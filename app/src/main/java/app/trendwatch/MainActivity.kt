@@ -2,7 +2,9 @@ package app.trendwatch
 
 import android.Manifest
 import android.app.Application
+import android.content.Intent
 import android.content.pm.PackageManager
+import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -38,7 +40,26 @@ class FeedVM(app: Application) : AndroidViewModel(app) {
     var loading by mutableStateOf(false)
     var error by mutableStateOf<String?>(null)
 
+    // Daily digest (the "Today" screen)
+    var digest by mutableStateOf<Feed?>(null)
+    var digestRaw by mutableStateOf<String?>(null)
+    var digestDates by mutableStateOf<List<String>>(emptyList())
+    var digestDay by mutableStateOf<String?>(null)      // null = today's running digest
+    var digestLoading by mutableStateOf(false)
+    var digestError by mutableStateOf<String?>(null)
+
     init { load() }
+
+    fun loadDigest(day: String? = digestDay) = viewModelScope.launch {
+        digestDay = day
+        digestLoading = true; digestError = null
+        try {
+            val (f, raw) = FeedRepo.digest(getApplication(), day)
+            digest = f; digestRaw = raw
+        } catch (e: Exception) { digestError = "Couldn't load the digest: ${e.message}" }
+        runCatching { digestDates = FeedRepo.digestDates(getApplication()) }
+        digestLoading = false
+    }
 
     fun load() = viewModelScope.launch {
         loading = true; error = null
@@ -53,17 +74,45 @@ class MainActivity : ComponentActivity() {
     private val vm: FeedVM by viewModels()
     private val askNotif = registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
 
+    // Export: "Save" asks Android where to put the file, then writes the text there.
+    private var pendingSave: String? = null
+    private fun writePending(uri: Uri?) {
+        val text = pendingSave; pendingSave = null
+        if (uri != null && text != null) runCatching {
+            contentResolver.openOutputStream(uri)?.use { it.write(text.toByteArray()) }
+        }
+    }
+    private val saveMd = registerForActivityResult(ActivityResultContracts.CreateDocument("text/markdown")) { writePending(it) }
+    private val saveJson = registerForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { writePending(it) }
+
+    private fun saveText(name: String, text: String) {
+        pendingSave = text
+        if (name.endsWith(".json")) saveJson.launch(name) else saveMd.launch(name)
+    }
+
+    private fun shareText(title: String, text: String) {
+        if (text.length > 300_000) { saveText("trendwatch-digest.md", text); return }   // too big for the share sheet
+        val send = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_SUBJECT, title)
+            putExtra(Intent.EXTRA_TEXT, text)
+        }
+        startActivity(Intent.createChooser(send, title))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         if (Build.VERSION.SDK_INT >= 33 &&
             checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
         ) askNotif.launch(Manifest.permission.POST_NOTIFICATIONS)
         RefreshWorker.schedule(this)
-        setContent { MaterialTheme { Surface(Modifier.fillMaxSize()) { App(vm) } } }
+        setContent { MaterialTheme { Surface(Modifier.fillMaxSize()) {
+            App(vm, { t, x -> shareText(t, x) }, { n, x -> saveText(n, x) })
+        } } }
     }
 }
 
-private val TABS = listOf("all", "stories", "products", "videos", "topics")
+private val TABS = listOf("all", "stories", "products", "videos", "topics", "science", "business", "safety")
 private val SORTS = listOf("Heat", "Velocity", "Growth", "Newest")
 
 fun fmt(n: Double): String = when {
@@ -74,7 +123,76 @@ fun fmt(n: Double): String = when {
 }
 
 @Composable
-fun App(vm: FeedVM) {
+fun App(vm: FeedVM, onShare: (String, String) -> Unit, onSave: (String, String) -> Unit) {
+    var screen by remember { mutableStateOf("feed") }
+    Column(Modifier.fillMaxSize().systemBarsPadding()) {
+        Box(Modifier.weight(1f)) {
+            if (screen == "feed") FeedScreen(vm) else DigestScreen(vm, onShare, onSave)
+        }
+        NavigationBar(windowInsets = WindowInsets(0, 0, 0, 0)) {
+            NavigationBarItem(selected = screen == "feed", onClick = { screen = "feed" },
+                icon = { Text("📰") }, label = { Text("Feed") })
+            NavigationBarItem(selected = screen == "today", onClick = { screen = "today" },
+                icon = { Text("📅") }, label = { Text("Today") })
+        }
+    }
+}
+
+@Composable
+fun DigestScreen(vm: FeedVM, onShare: (String, String) -> Unit, onSave: (String, String) -> Unit) {
+    LaunchedEffect(Unit) { if (vm.digest == null) vm.loadDigest(null) }
+    val d = vm.digest
+    var open by remember { mutableStateOf(setOf<String>()) }
+    val grouped = d?.items.orEmpty().groupBy { it.category }
+    val order = CATEGORY_LABELS.keys.toList() + grouped.keys.filter { it !in CATEGORY_LABELS }
+
+    Column(Modifier.fillMaxSize()) {
+        Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 4.dp, top = 8.dp),
+            verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text("Daily digest", style = MaterialTheme.typography.headlineSmall)
+                Text(if (d == null) "Not loaded yet" else "${d.date ?: ""} · ${d.runs} collections · ${d.items.size} items",
+                    style = MaterialTheme.typography.labelSmall)
+            }
+            TextButton({ vm.loadDigest() }, enabled = !vm.digestLoading) { Text(if (vm.digestLoading) "…" else "Refresh") }
+        }
+        if (vm.digestDates.size > 1) LazyRow(contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            items(vm.digestDates) { day ->
+                val latest = vm.digestDates.first()
+                FilterChip((vm.digestDay ?: latest) == day, { vm.loadDigest(if (day == latest) null else day) }, { Text(day) })
+            }
+        }
+        if (d != null && d.items.isNotEmpty()) Row(Modifier.padding(horizontal = 12.dp, vertical = 4.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Button({ onShare("TrendWatch ${d.date ?: ""}", digestMarkdown(d)) }) { Text("Share") }
+            OutlinedButton({ onSave("trendwatch-${d.date ?: "digest"}.md", digestMarkdown(d)) }) { Text("Save .md") }
+            OutlinedButton({ vm.digestRaw?.let { onSave("trendwatch-${d.date ?: "digest"}.json", it) } }) { Text("Save .json") }
+        }
+        vm.digestError?.let { Text(it, Modifier.padding(horizontal = 16.dp), color = MaterialTheme.colorScheme.error) }
+        if (d != null && d.items.isEmpty()) Text("No items collected for this day yet.", Modifier.padding(16.dp))
+
+        LazyColumn(contentPadding = PaddingValues(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            order.forEach { cat ->
+                val rows = grouped[cat].orEmpty().sortedByDescending { it.heat }
+                if (rows.isEmpty()) return@forEach
+                val isOpen = cat in open
+                item(key = "h-$cat") {
+                    Card(Modifier.fillMaxWidth().clickable { open = if (isOpen) open - cat else open + cat }) {
+                        Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text(CATEGORY_LABELS[cat] ?: cat, Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+                            Text("${rows.size}  " + if (isOpen) "▲" else "▼")
+                        }
+                    }
+                }
+                if (isOpen) items(rows, key = { it.id }) { ItemCard(it) }
+            }
+        }
+    }
+}
+
+@Composable
+fun FeedScreen(vm: FeedVM) {
     var tab by remember { mutableStateOf("all") }
     var source by remember { mutableStateOf<String?>(null) }
     var sort by remember { mutableStateOf("Heat") }
@@ -99,7 +217,7 @@ fun App(vm: FeedVM) {
 
     if (showSettings) SettingsDialog(onDismiss = { showSettings = false }, onSaved = { vm.load() })
 
-    Column(Modifier.fillMaxSize().systemBarsPadding()) {
+    Column(Modifier.fillMaxSize()) {
         Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 4.dp, top = 8.dp),
             verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
@@ -135,7 +253,9 @@ fun App(vm: FeedVM) {
             item { FilterChip(source == null, { source = null }, { Text("All sources") }) }
             items(sources) { s -> FilterChip(source == s, { source = if (source == s) null else s }, { Text(s) }) }
         }
-        if (shown.isEmpty() && !vm.loading) {
+        if (shown.isEmpty() && !vm.loading && tab == "products") {
+            Text("No product sources yet. Lazada and Shopee can be added later.", Modifier.padding(16.dp))
+        } else if (shown.isEmpty() && !vm.loading) {
             Text("Nothing here yet. If this is a fresh install, wait for the first data collection to finish, " +
                 "then tap Refresh. Otherwise check the feed URL in Settings.", Modifier.padding(16.dp))
         }
@@ -215,6 +335,10 @@ fun ItemCard(item: Item) {
                     item.deltaPct?.let { "${if (it >= 0) "+" else ""}${fmt(it)}% since last update" },
                 )
                 if (extra.isNotEmpty()) Text(extra.joinToString("  ·  "), style = MaterialTheme.typography.bodySmall)
+                item.summary?.let { Text(it, style = MaterialTheme.typography.bodySmall, maxLines = 3, overflow = TextOverflow.Ellipsis) }
+                val host = runCatching { Uri.parse(item.url).host }.getOrNull()
+                if (host != null) Text("🔗 $host", style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.primary, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 if (item.history.size >= 2) Spark(item.history, Modifier.fillMaxWidth().height(28.dp).padding(top = 6.dp))
             }
         }
