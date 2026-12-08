@@ -31,10 +31,12 @@ jobs:
         run: python collector/collect.py
         env:
           GEOS: "US,PH"
+          TZ_NAME: "Asia/Manila"
+          KEEP_DAYS: "14"
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          PRODUCTHUNT_TOKEN: ${{ secrets.PRODUCTHUNT_TOKEN }}
-          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
-          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+          OPENALEX_EMAIL: ${{ secrets.OPENALEX_EMAIL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Save files and data to the repo
