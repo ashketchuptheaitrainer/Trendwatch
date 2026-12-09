@@ -48,6 +48,9 @@ class FeedVM(app: Application) : AndroidViewModel(app) {
     var digestLoading by mutableStateOf(false)
     var digestError by mutableStateOf<String?>(null)
 
+    // Bumped whenever the save folder changes, so the UI re-reads it from Prefs.
+    var folderVersion by mutableStateOf(0)
+
     init { load() }
 
     fun loadDigest(day: String? = digestDay) = viewModelScope.launch {
@@ -73,6 +76,19 @@ class FeedVM(app: Application) : AndroidViewModel(app) {
 class MainActivity : ComponentActivity() {
     private val vm: FeedVM by viewModels()
     private val askNotif = registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
+
+    private val pickFolder = registerForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
+        if (uri != null) {
+            contentResolver.takePersistableUriPermission(
+                uri,
+                Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION
+            )
+            Prefs.setSaveFolderUri(this, uri.toString())
+            vm.folderVersion++
+            AutoSaveWorker.runOnceNow(this)
+            MailWorker.runOnceNow(this)
+        }
+    }
 
     // Export: "Save" asks Android where to put the file, then writes the text there.
     private var pendingSave: String? = null
@@ -106,8 +122,17 @@ class MainActivity : ComponentActivity() {
             checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
         ) askNotif.launch(Manifest.permission.POST_NOTIFICATIONS)
         RefreshWorker.schedule(this)
+        AutoSaveWorker.schedule(this)
+        MailWorker.schedule(this)
+        ProfileCheckWorker.schedule(this)
+        AutoSaveWorker.runOnceNow(this)   // catch up on anything unsaved every time the app opens
+        MailWorker.runOnceNow(this)
         setContent { MaterialTheme { Surface(Modifier.fillMaxSize()) {
-            App(vm, { t, x -> shareText(t, x) }, { n, x -> saveText(n, x) })
+            App(
+                vm, { t, x -> shareText(t, x) }, { n, x -> saveText(n, x) }, { pickFolder.launch(null) },
+                onCheckProfilesNow = { ProfileCheckWorker.runOnceNow(this) },
+                onLoginFacebook = { startActivity(Intent(this, FacebookLoginActivity::class.java)) },
+            )
         } } }
     }
 }
@@ -123,23 +148,35 @@ fun fmt(n: Double): String = when {
 }
 
 @Composable
-fun App(vm: FeedVM, onShare: (String, String) -> Unit, onSave: (String, String) -> Unit) {
+fun App(
+    vm: FeedVM, onShare: (String, String) -> Unit, onSave: (String, String) -> Unit, onChooseFolder: () -> Unit,
+    onCheckProfilesNow: () -> Unit, onLoginFacebook: () -> Unit,
+) {
     var screen by remember { mutableStateOf("feed") }
     Column(Modifier.fillMaxSize().systemBarsPadding()) {
         Box(Modifier.weight(1f)) {
-            if (screen == "feed") FeedScreen(vm) else DigestScreen(vm, onShare, onSave)
+            when (screen) {
+                "feed" -> FeedScreen(vm)
+                "today" -> DigestScreen(vm, onShare, onSave, onChooseFolder)
+                "growth" -> GrowthScreen()
+                else -> ProfilesScreen(onCheckProfilesNow, onLoginFacebook)
+            }
         }
         NavigationBar(windowInsets = WindowInsets(0, 0, 0, 0)) {
             NavigationBarItem(selected = screen == "feed", onClick = { screen = "feed" },
                 icon = { Text("📰") }, label = { Text("Feed") })
             NavigationBarItem(selected = screen == "today", onClick = { screen = "today" },
                 icon = { Text("📅") }, label = { Text("Today") })
+            NavigationBarItem(selected = screen == "profiles", onClick = { screen = "profiles" },
+                icon = { Text("👤") }, label = { Text("Profiles") })
+            NavigationBarItem(selected = screen == "growth", onClick = { screen = "growth" },
+                icon = { Text("🚀") }, label = { Text("Growth") })
         }
     }
 }
 
 @Composable
-fun DigestScreen(vm: FeedVM, onShare: (String, String) -> Unit, onSave: (String, String) -> Unit) {
+fun DigestScreen(vm: FeedVM, onShare: (String, String) -> Unit, onSave: (String, String) -> Unit, onChooseFolder: () -> Unit) {
     LaunchedEffect(Unit) { if (vm.digest == null) vm.loadDigest(null) }
     val d = vm.digest
     var open by remember { mutableStateOf(setOf<String>()) }
@@ -155,6 +192,18 @@ fun DigestScreen(vm: FeedVM, onShare: (String, String) -> Unit, onSave: (String,
                     style = MaterialTheme.typography.labelSmall)
             }
             TextButton({ vm.loadDigest() }, enabled = !vm.digestLoading) { Text(if (vm.digestLoading) "…" else "Refresh") }
+        }
+        run {
+            vm.folderVersion // read so this row recomposes once a folder is chosen
+            val c = LocalContext.current
+            val chosen = Prefs.saveFolderUri(c) != null
+            Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    if (chosen) "Auto-save folder: chosen" else "Auto-save folder: not set — pick one to turn on auto-save",
+                    Modifier.weight(1f), style = MaterialTheme.typography.labelSmall,
+                )
+                TextButton(onChooseFolder) { Text(if (chosen) "Change folder" else "Choose save folder") }
+            }
         }
         if (vm.digestDates.size > 1) LazyRow(contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
             horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -271,6 +320,9 @@ fun SettingsDialog(onDismiss: () -> Unit, onSaved: () -> Unit) {
     var url by remember { mutableStateOf(Prefs.feedUrl(c)) }
     var notify by remember { mutableStateOf(Prefs.notify(c)) }
     var threshold by remember { mutableStateOf(fmt(Prefs.threshold(c))) }
+    var mailboxEmail by remember { mutableStateOf(Prefs.mailboxEmail(c)) }
+    var mailboxPassword by remember { mutableStateOf(Prefs.mailboxAppPassword(c)) }
+    var profileHours by remember { mutableStateOf(Prefs.profileCheckIntervalHours(c).toString()) }
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text("Settings") },
@@ -283,6 +335,14 @@ fun SettingsDialog(onDismiss: () -> Unit, onSaved: () -> Unit) {
                 }
                 OutlinedTextField(threshold, { threshold = it }, singleLine = true,
                     label = { Text("Alert when growth ≥ (%)") })
+                Text("Harvest mailbox", style = MaterialTheme.typography.labelLarge)
+                OutlinedTextField(mailboxEmail, { mailboxEmail = it }, singleLine = true,
+                    label = { Text("Mailbox email") })
+                OutlinedTextField(mailboxPassword, { mailboxPassword = it }, singleLine = true,
+                    label = { Text("Mailbox app password") })
+                Text("Profiles", style = MaterialTheme.typography.labelLarge)
+                OutlinedTextField(profileHours, { profileHours = it }, singleLine = true,
+                    label = { Text("Check profiles every (hours)") })
             }
         },
         confirmButton = {
@@ -290,6 +350,10 @@ fun SettingsDialog(onDismiss: () -> Unit, onSaved: () -> Unit) {
                 Prefs.setFeedUrl(c, url)
                 Prefs.setNotify(c, notify)
                 threshold.toDoubleOrNull()?.let { Prefs.setThreshold(c, it) }
+                Prefs.setMailboxEmail(c, mailboxEmail)
+                Prefs.setMailboxAppPassword(c, mailboxPassword)
+                MailWorker.runOnceNow(c)
+                profileHours.toIntOrNull()?.let { Prefs.setProfileCheckIntervalHours(c, it); ProfileCheckWorker.schedule(c) }
                 onSaved(); onDismiss()
             }) { Text("Save") }
         },
