@@ -38,14 +38,18 @@ class ProfileCheckWorker(ctx: Context, params: WorkerParameters) : CoroutineWork
         val c = applicationContext
         val runStart = System.currentTimeMillis()
         for (snap in ProfilesStore.load(c)) {
-            runCatching {
+            // A single profile failing (blocked, offline, page changed) never stops the others,
+            // and the reason is saved so the Profiles tab can show it.
+            val status = try {
                 when (snap.profile.platform) {
                     Platform.YOUTUBE -> checkYouTube(c, snap)
                     Platform.TIKTOK -> checkTikTok(c, snap)
                     Platform.FACEBOOK -> checkFacebook(c, snap)
                 }
+            } catch (e: Exception) {
+                "Error: ${e.message ?: e.javaClass.simpleName}"
             }
-            // A single profile failing (blocked, offline, page changed) never stops the others.
+            ProfilesStore.setStatus(c, snap.profile.id, status)
         }
         // Add this check's readings to today's Profiles file (never rewrites anything already saved).
         val fresh = ProfilesStore.load(c).mapNotNull { snap ->
@@ -74,8 +78,11 @@ class ProfileCheckWorker(ctx: Context, params: WorkerParameters) : CoroutineWork
         ProfilesStore.updateVideos(c, snap.profile.id, updated)
     }
 
-    private fun checkYouTube(c: Context, snap: ProfileSnapshot) {
-        val channelId = snap.profile.resolvedId ?: YouTubeClient.resolveChannelId(snap.profile.url) ?: return
+    // Each check returns a short status line. When nothing comes back, the videos already saved
+    // are left alone (an empty answer never wipes what is on screen).
+    private fun checkYouTube(c: Context, snap: ProfileSnapshot): String {
+        val channelId = snap.profile.resolvedId ?: YouTubeClient.resolveChannelId(snap.profile.url)
+            ?: return "Couldn't find a YouTube channel from that link"
         if (snap.profile.resolvedId == null) {
             val current = ProfilesStore.load(c)
             val idx = current.indexOfFirst { it.profile.id == snap.profile.id }
@@ -85,22 +92,28 @@ class ProfileCheckWorker(ctx: Context, params: WorkerParameters) : CoroutineWork
             }
         }
         val fetched = YouTubeClient.fetchChannelVideos(channelId)
+        if (fetched.isEmpty()) return "YouTube returned no videos for this channel"
         val stats = fetched.associate { (raw, s) -> raw.id to s }
         val rows = fetched.map { (raw, _) -> Triple(raw.id, raw.title, "https://www.youtube.com/watch?v=${raw.id}") }
         mergeAndSave(c, snap, rows, stats)
+        return "OK: ${rows.size} videos"
     }
 
-    private fun checkTikTok(c: Context, snap: ProfileSnapshot) {
+    private fun checkTikTok(c: Context, snap: ProfileSnapshot): String {
         val fetched = TikTokClient.fetchProfileVideos(snap.profile.url)
+        if (fetched.isEmpty()) return "TikTok returned no videos (the page may be blocked or changed)"
         val stats = fetched.associate { it.id to (it.views to it.likes) }
         val rows = fetched.map { Triple(it.id, it.title, "${snap.profile.url.trimEnd('/')}/video/${it.id}") }
         mergeAndSave(c, snap, rows, stats)
+        return "OK: ${rows.size} videos"
     }
 
-    private fun checkFacebook(c: Context, snap: ProfileSnapshot) {
+    private fun checkFacebook(c: Context, snap: ProfileSnapshot): String {
         val fetched = FacebookClient.fetchPageVideos(c, snap.profile.url)
+        if (fetched.isEmpty()) return "Facebook returned no videos (log in again, or the page layout changed)"
         val stats = fetched.associate { it.id to (it.views to null as Long?) }
         val rows = fetched.map { Triple(it.id, it.title, "https://www.facebook.com/watch/?v=${it.id}") }
         mergeAndSave(c, snap, rows, stats)
+        return "OK: ${rows.size} videos"
     }
 }

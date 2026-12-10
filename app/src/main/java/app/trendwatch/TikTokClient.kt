@@ -22,7 +22,7 @@ object TikTokClient {
     data class RawVideo(val id: String, val title: String, val views: Long?, val likes: Long?)
 
     fun fetchProfileVideos(profileUrl: String): List<RawVideo> {
-        val html = try { downloadHtml(profileUrl) } catch (e: Exception) { return emptyList() }
+        val html = downloadHtml(profileUrl) // a blocked or failed request is reported, not hidden
         val found = mutableListOf<RawVideo>()
         val seen = mutableSetOf<String>()
 

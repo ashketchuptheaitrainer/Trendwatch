@@ -15,13 +15,18 @@ object YouTubeClient {
 
     private fun get(path: String, params: Map<String, String>): JSONObject {
         val key = BuildConfig.YOUTUBE_API_KEY
+        if (key.isBlank()) error("No YouTube key was built into this app")
         val query = (params + ("key" to key)).entries.joinToString("&") {
             "${it.key}=${URLEncoder.encode(it.value, "UTF-8")}"
         }
         val conn = URL("$BASE/$path?$query").openConnection() as HttpURLConnection
         conn.connectTimeout = 15000; conn.readTimeout = 20000
         try {
-            if (conn.responseCode != 200) error("YouTube API HTTP ${conn.responseCode}")
+            if (conn.responseCode != 200) {
+                val body = try { conn.errorStream?.bufferedReader()?.use { it.readText() } } catch (e: Exception) { null }
+                val msg = body?.let { runCatching { JSONObject(it).getJSONObject("error").optString("message") }.getOrNull() }
+                error("YouTube API HTTP ${conn.responseCode}" + if (!msg.isNullOrBlank()) ": $msg" else "")
+            }
             return JSONObject(conn.inputStream.bufferedReader().use { it.readText() })
         } finally { conn.disconnect() }
     }

@@ -130,7 +130,10 @@ class MainActivity : ComponentActivity() {
         setContent { MaterialTheme { Surface(Modifier.fillMaxSize()) {
             App(
                 vm, { t, x -> shareText(t, x) }, { n, x -> saveText(n, x) }, { pickFolder.launch(null) },
-                onCheckProfilesNow = { ProfileCheckWorker.runOnceNow(this) },
+                onCheckProfilesNow = {
+                    ProfileCheckWorker.runOnceNow(this)
+                    android.widget.Toast.makeText(this, "Checking profiles… results show on each profile in about a minute", android.widget.Toast.LENGTH_LONG).show()
+                },
                 onLoginFacebook = { startActivity(Intent(this, FacebookLoginActivity::class.java)) },
             )
         } } }

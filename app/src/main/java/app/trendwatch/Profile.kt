@@ -13,6 +13,8 @@ data class Profile(
     val name: String,        // the label the user gave it
     val url: String,         // the link the user pasted
     val resolvedId: String? = null, // e.g. resolved YouTube channel id, filled in after the first check
+    val lastStatus: String = "",    // what happened at the last check ("OK: 10 videos", or why it failed)
+    val lastStatusAt: Long = 0L,
 )
 
 /** One stored reading of a video's numbers at one check. The app keeps the last 7 days of these. */
@@ -83,6 +85,16 @@ object ProfilesStore {
         }
     }
 
+    fun setStatus(c: Context, profileId: String, status: String) {
+        val current = load(c)
+        val idx = current.indexOfFirst { it.profile.id == profileId }
+        if (idx >= 0) {
+            val old = current[idx]
+            current[idx] = old.copy(profile = old.profile.copy(lastStatus = status, lastStatusAt = System.currentTimeMillis()))
+            save(c, current)
+        }
+    }
+
     private fun toJson(s: ProfileSnapshot): JSONObject {
         val o = JSONObject()
         o.put("id", s.profile.id)
@@ -90,6 +102,8 @@ object ProfilesStore {
         o.put("name", s.profile.name)
         o.put("url", s.profile.url)
         o.put("resolvedId", s.profile.resolvedId)
+        o.put("status", s.profile.lastStatus)
+        o.put("statusAt", s.profile.lastStatusAt)
         val vids = JSONArray()
         s.videos.forEach { v ->
             val vo = JSONObject()
@@ -116,6 +130,8 @@ object ProfilesStore {
             name = o.getString("name"),
             url = o.getString("url"),
             resolvedId = if (o.isNull("resolvedId")) null else o.optString("resolvedId", null),
+            lastStatus = o.optString("status", ""),
+            lastStatusAt = o.optLong("statusAt", 0L),
         )
         val vids = o.optJSONArray("videos") ?: JSONArray()
         val videos = (0 until vids.length()).map { i ->

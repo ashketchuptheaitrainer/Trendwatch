@@ -99,12 +99,23 @@ private fun ProfileSection(snap: ProfileSnapshot, onRemove: () -> Unit) {
                 }
                 TextButton(onRemove) { Text("Remove") }
             }
+            val st = snap.profile
+            Text(
+                if (st.lastStatusAt == 0L) "Not checked yet" else "Last check ${checkTime(st.lastStatusAt)}: ${st.lastStatus}",
+                style = MaterialTheme.typography.labelSmall,
+            )
             snap.videos.sortedByDescending { it.views ?: 0 }.take(5).forEach { v ->
                 Spacer(Modifier.height(4.dp))
                 VideoRow(snap.profile, v)
             }
         }
     }
+}
+
+private fun checkTime(ms: Long): String {
+    val f = java.text.SimpleDateFormat("MMM d HH:mm", java.util.Locale.US)
+    f.timeZone = java.util.TimeZone.getTimeZone("Asia/Manila")
+    return f.format(java.util.Date(ms))
 }
 
 @Composable
