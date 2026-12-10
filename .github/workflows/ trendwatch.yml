@@ -63,9 +63,11 @@ jobs:
         with: { gradle-version: "8.9" }
       - name: Build APK
         if: github.event_name != 'schedule'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
-          gradle :app:assembleDebug --no-daemon -PFEED_URL="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/docs/feed.json"
+          gradle :app:assembleDebug --no-daemon -PFEED_URL="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/docs/feed.json" -PYOUTUBE_API_KEY="$YOUTUBE_API_KEY"
           mkdir out && cp app/build/outputs/apk/debug/app-debug.apk out/TrendWatch.apk
       - uses: actions/upload-artifact@v4
         if: github.event_name != 'schedule'
