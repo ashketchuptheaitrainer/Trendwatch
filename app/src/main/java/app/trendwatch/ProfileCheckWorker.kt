@@ -44,7 +44,7 @@ class ProfileCheckWorker(ctx: Context, params: WorkerParameters) : CoroutineWork
                 when (snap.profile.platform) {
                     Platform.YOUTUBE -> checkYouTube(c, snap)
                     Platform.TIKTOK -> checkTikTok(c, snap)
-                    Platform.FACEBOOK -> checkFacebook(c, snap)
+                    Platform.FACEBOOK -> continue // Facebook is read by you with the Scan button, never automatically
                 }
             } catch (e: Exception) {
                 "Error: ${e.message ?: e.javaClass.simpleName}"
@@ -62,20 +62,7 @@ class ProfileCheckWorker(ctx: Context, params: WorkerParameters) : CoroutineWork
     }
 
     private fun mergeAndSave(c: Context, snap: ProfileSnapshot, idsTitles: List<Triple<String, String, String>>, stats: Map<String, Pair<Long?, Long?>>) {
-        val now = System.currentTimeMillis()
-        val prevById = snap.videos.associateBy { it.videoId }
-        val updated = idsTitles.map { (id, title, url) ->
-            val (views, likes) = stats[id] ?: (null to null)
-            val prev = prevById[id]
-            // Older saved data had no history yet: start it from the last known numbers.
-            val old = prev?.readings?.takeIf { it.isNotEmpty() }
-                ?: listOfNotNull(prev?.takeIf { it.views != null }?.let { Reading(it.lastCheckedAt, it.views, it.likes) })
-            val readings = (old + Reading(now, views, likes)).filter { it.t >= now - WEEK_MS }
-            TrackedVideo(id, title, url, views, likes,
-                prevViews = prev?.views, firstSeenAt = prev?.firstSeenAt ?: now, lastCheckedAt = now,
-                readings = readings)
-        }
-        ProfilesStore.updateVideos(c, snap.profile.id, updated)
+        ProfileMerge.mergeAndSave(c, snap, idsTitles, stats)
     }
 
     // Each check returns a short status line. When nothing comes back, the videos already saved
@@ -105,15 +92,6 @@ class ProfileCheckWorker(ctx: Context, params: WorkerParameters) : CoroutineWork
         val base = snap.profile.url.substringBefore("?").trimEnd('/')
         val stats = fetched.associate { it.id to (it.views to it.likes) }
         val rows = fetched.map { Triple(it.id, it.title, "$base/video/${it.id}") }
-        mergeAndSave(c, snap, rows, stats)
-        return "OK: ${rows.size} videos"
-    }
-
-    private fun checkFacebook(c: Context, snap: ProfileSnapshot): String {
-        val fetched = FacebookClient.fetchPageVideos(c, snap.profile.url)
-        if (fetched.isEmpty()) return "Facebook returned no videos (log in again, or the page layout changed)"
-        val stats = fetched.associate { it.id to (it.views to null as Long?) }
-        val rows = fetched.map { Triple(it.id, it.title, "https://www.facebook.com/watch/?v=${it.id}") }
         mergeAndSave(c, snap, rows, stats)
         return "OK: ${rows.size} videos"
     }
