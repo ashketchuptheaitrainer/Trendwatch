@@ -15,5 +15,6 @@
             </intent-filter>
         </activity>
         <activity android:name=".FacebookLoginActivity" android:exported="false" android:label="Facebook login" />
+        <activity android:name=".FacebookScanActivity" android:exported="false" android:label="Facebook scan" />
     </application>
 </manifest>
