@@ -1,11 +1,13 @@
 package app.trendwatch
 
 import android.app.Application
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -32,6 +34,11 @@ fun ProfilesScreen(onCheckNow: () -> Unit, onLoginFacebook: () -> Unit) {
     val vm: ProfilesVM = viewModel()
     var showAdd by remember { mutableStateOf(false) }
     var fbLoggedIn by remember { mutableStateOf(FacebookClient.isLoggedIn()) }
+    // Whether each section is open. Remembered while the app is running.
+    var risingOpen by rememberSaveable { mutableStateOf(true) }
+    var facebookOpen by rememberSaveable { mutableStateOf(true) }
+    var tiktokOpen by rememberSaveable { mutableStateOf(true) }
+    var youtubeOpen by rememberSaveable { mutableStateOf(true) }
     // Refresh while this screen is open, so new check results appear without reopening the tab.
     LaunchedEffect(Unit) { while (true) { vm.reload(); fbLoggedIn = FacebookClient.isLoggedIn(); kotlinx.coroutines.delay(5000) } }
 
@@ -42,47 +49,95 @@ fun ProfilesScreen(onCheckNow: () -> Unit, onLoginFacebook: () -> Unit) {
         .sortedByDescending { (_, v) -> growthOf(v) }
         .take(15)
 
-    Column(Modifier.fillMaxSize()) {
-        Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 4.dp, top = 8.dp),
-            verticalAlignment = Alignment.CenterVertically) {
-            Column(Modifier.weight(1f)) {
-                Text("Profiles", style = MaterialTheme.typography.headlineSmall)
-                Text("${vm.snapshots.size} tracked", style = MaterialTheme.typography.labelSmall)
+    // One scrolling list: every section header is always visible, and each one opens and closes on its own.
+    LazyColumn(
+        Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        item(key = "top") {
+            Column {
+                Row(Modifier.fillMaxWidth().padding(start = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("Profiles", style = MaterialTheme.typography.headlineSmall)
+                        Text("${vm.snapshots.size} tracked", style = MaterialTheme.typography.labelSmall)
+                    }
+                    TextButton({ onCheckNow(); vm.reload() }) { Text("Check now") }
+                    TextButton({ showAdd = true }) { Text("Add") }
+                }
+                Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        if (fbLoggedIn) "Facebook: logged in" else "Facebook: not logged in yet",
+                        Modifier.weight(1f), style = MaterialTheme.typography.labelSmall,
+                    )
+                    TextButton({ onLoginFacebook(); fbLoggedIn = FacebookClient.isLoggedIn() }) {
+                        Text(if (fbLoggedIn) "Log in again" else "Log in")
+                    }
+                }
             }
-            TextButton({ onCheckNow(); vm.reload() }) { Text("Check now") }
-            TextButton({ showAdd = true }) { Text("Add") }
         }
 
-        Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(
-                if (fbLoggedIn) "Facebook: logged in" else "Facebook: not logged in yet",
-                Modifier.weight(1f), style = MaterialTheme.typography.labelSmall,
-            )
-            TextButton({ onLoginFacebook(); fbLoggedIn = FacebookClient.isLoggedIn() }) {
-                Text(if (fbLoggedIn) "Log in again" else "Log in")
+        item(key = "rising-header") {
+            SectionHeader("Rising", "${rising.size} videos", risingOpen) { risingOpen = !risingOpen }
+        }
+        if (risingOpen) {
+            if (rising.isEmpty()) {
+                item(key = "rising-empty") {
+                    Text("Nothing rising yet. Growth shows after a profile has been checked twice.",
+                        Modifier.padding(horizontal = 8.dp), style = MaterialTheme.typography.bodySmall)
+                }
+            } else {
+                items(rising, key = { "rising-${it.first.id}-${it.second.videoId}" }) { (profile, video) ->
+                    VideoRow(profile, video)
+                }
             }
         }
 
-        if (rising.isNotEmpty()) {
-            Text("Rising", Modifier.padding(start = 16.dp, top = 12.dp, bottom = 4.dp),
-                style = MaterialTheme.typography.titleMedium)
-            Column(Modifier.padding(horizontal = 12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                rising.forEach { (profile, video) -> VideoRow(profile, video) }
+        val sections = listOf(
+            Triple(Platform.FACEBOOK, "Facebook", facebookOpen),
+            Triple(Platform.TIKTOK, "TikTok", tiktokOpen),
+            Triple(Platform.YOUTUBE, "YouTube", youtubeOpen),
+        )
+        for ((platform, label, open) in sections) {
+            val snaps = vm.snapshots.filter { it.profile.platform == platform }
+            item(key = "header-${platform.name}") {
+                SectionHeader(label, if (snaps.size == 1) "1 profile" else "${snaps.size} profiles", open) {
+                    when (platform) {
+                        Platform.FACEBOOK -> facebookOpen = !facebookOpen
+                        Platform.TIKTOK -> tiktokOpen = !tiktokOpen
+                        Platform.YOUTUBE -> youtubeOpen = !youtubeOpen
+                    }
+                }
+            }
+            if (open) {
+                if (snaps.isEmpty()) {
+                    item(key = "empty-${platform.name}") {
+                        Text("No $label profiles added yet.", Modifier.padding(horizontal = 8.dp),
+                            style = MaterialTheme.typography.bodySmall)
+                    }
+                } else {
+                    items(snaps, key = { it.profile.id }) { snap ->
+                        ProfileSection(snap, onRemove = { ProfilesStore.removeProfile(c, snap.profile.id); vm.reload() })
+                    }
+                }
             }
         }
+    }
+}
 
-        Text("All profiles", Modifier.padding(start = 16.dp, top = 12.dp, bottom = 4.dp),
-            style = MaterialTheme.typography.titleMedium)
-
-        if (vm.snapshots.isEmpty()) {
-            Text("No profiles added yet. Tap Add to track a YouTube, TikTok or Facebook page.",
-                Modifier.padding(16.dp))
-        }
-
-        LazyColumn(Modifier.weight(1f).padding(horizontal = 12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            items(vm.snapshots, key = { it.profile.id }) { snap ->
-                ProfileSection(snap, onRemove = { ProfilesStore.removeProfile(c, snap.profile.id); vm.reload() })
-            }
+/** A section title row that is always shown; tapping it opens or closes the section below it. */
+@Composable
+private fun SectionHeader(title: String, count: String, open: Boolean, onToggle: () -> Unit) {
+    Surface(
+        Modifier.fillMaxWidth().clickable(onClick = onToggle),
+        shape = MaterialTheme.shapes.medium,
+        color = MaterialTheme.colorScheme.surfaceVariant,
+    ) {
+        Row(Modifier.padding(horizontal = 12.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+            Text(count, style = MaterialTheme.typography.labelMedium)
+            Spacer(Modifier.width(10.dp))
+            Text(if (open) "▾" else "▸", style = MaterialTheme.typography.titleMedium)
         }
     }
 }
@@ -94,7 +149,7 @@ private fun ProfileSection(snap: ProfileSnapshot, onRemove: () -> Unit) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text(snap.profile.name, style = MaterialTheme.typography.titleSmall)
-                    Text("${snap.profile.platform.name.lowercase().replaceFirstChar { it.uppercase() }} · ${snap.videos.size} videos tracked",
+                    Text("${snap.videos.size} videos tracked",
                         style = MaterialTheme.typography.labelSmall)
                 }
                 TextButton(onRemove) { Text("Remove") }

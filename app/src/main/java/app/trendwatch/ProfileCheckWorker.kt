@@ -99,11 +99,12 @@ class ProfileCheckWorker(ctx: Context, params: WorkerParameters) : CoroutineWork
         return "OK: ${rows.size} videos"
     }
 
-    private fun checkTikTok(c: Context, snap: ProfileSnapshot): String {
-        val fetched = TikTokClient.fetchProfileVideos(snap.profile.url)
+    private suspend fun checkTikTok(c: Context, snap: ProfileSnapshot): String {
+        val fetched = TikTokClient.fetchProfileVideos(c, snap.profile.url)
         if (fetched.isEmpty()) return "TikTok returned no videos (the page may be blocked or changed)"
+        val base = snap.profile.url.substringBefore("?").trimEnd('/')
         val stats = fetched.associate { it.id to (it.views to it.likes) }
-        val rows = fetched.map { Triple(it.id, it.title, "${snap.profile.url.trimEnd('/')}/video/${it.id}") }
+        val rows = fetched.map { Triple(it.id, it.title, "$base/video/${it.id}") }
         mergeAndSave(c, snap, rows, stats)
         return "OK: ${rows.size} videos"
     }
