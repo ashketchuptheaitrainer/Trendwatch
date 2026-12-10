@@ -18,8 +18,8 @@ android {
         applicationId = "app.trendwatch"
         minSdk = 26
         targetSdk = 35
-        versionCode = 4
-        versionName = "1.3"
+        versionCode = 5
+        versionName = "1.4"
         buildConfigField("String", "FEED_URL", "\"$feedUrl\"")
         buildConfigField("String", "HARVEST_MAILBOX_EMAIL", "\"ashketchuptheaitrainer@gmail.com\"")
         buildConfigField("String", "YOUTUBE_API_KEY", "\"$youtubeApiKey\"")
