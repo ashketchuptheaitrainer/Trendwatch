@@ -1,40 +1,52 @@
 # TrendWatch daily digest: 2026-12-31
 
-Time zone: Asia/Manila. Collected over 1 runs; 380 unique items. Every entry links to its original page. Heat is the best rank (0-100) the item reached during the day within its own source.
+Time zone: Asia/Manila. Collected over 2 runs; 433 unique items. Every entry links to its original page. Heat is the best rank (0-100) the item reached during the day within its own source.
 
-## News stories (101)
+## News stories (128)
 
-- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) | Hacker News | first seen 00:43 | heat 100 | points 1066, comments 471
+- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) | Hacker News | first seen 00:43 | heat 100 | points 1248, comments 533
   Discussion: https://news.ycombinator.com/item?id=51114459
 - [Drone helps Anne Arundel County Police locate , arrest 3 car thief suspects](https://wjla.com/newsletter-daily/drone-anne-arundel-county-police-locate-arrest-car-thief-suspects) | GDELT US | first seen 00:43 | heat 100
   wjla.com (United States)
+- [Five moments that defined the U.S.-Cuba relationship - NPR](https://news.google.com/rss/articles/CBMimgFBVV95cUxOX3gzSzRuV2tOWGszcVdERUZLdlNsb1NPVlNoaEFJeV9RalFnVHlFTGh2MlljaEJPWEczenVDMTRRc2NiOTBYakFkZjRHU2pBdEpYbi1GU0p6ajNHMWNjRmpWb1h0MzJ1RF9YWlRNQXhmVDJTUUVrSDd5SHJiLUk5d1pJcjlhWVJQMHVJZmY0OVlZamNYbVBxOE9B?oc=5) | Google News US | first seen 03:08 | heat 100 | position 1
+- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) | Hacker News | first seen 03:08 | heat 100 | points 440, comments 181
+  Discussion: https://news.ycombinator.com/item?id=51120999
 - [PhilHealth expands HIV outpatient coverage](https://www.sunstar.com.ph/cebu/philhealth-expands-hiv-outpatient-coverage) | GDELT PH | first seen 00:43 | heat 100
   sunstar.com.ph (Philippines)
-- [Sara Duterte in denial stage for clinging to VP post – Ridon - Inquirer.net](https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2VvN21xQUk5X2xyWlBFSkRaMW9lSWdNSDJBOV8ybm9UVngyOHhxM2RKSUx0eTI2UEo1TE1mbDBleEhSZ2ZOMGZVclpENjdvcmdyQXBmSWdBUlZld3p0NDQ3N05wVUJ4RkdxSGxYNmRETHk2ZDJXZy1jSEdjNlJGTktDV2VzN1hQWnhLRi1Ob3lRY1liVlFNdUFMUGHSAaIBQVVfeXFMT2Z5YWxSazNqMS1hcFdmdlg4RE5iOFhWc0FDVGJURkE4dkdHU0ZVVDJNTXYxc1NWUnpIXzkxVDlXaVRoVVBENHVicGN2WHFlalZSaFJ1SW5xSld2b3lPZFZRdnNYTzhxb0xGbmt6TTNBdFR5ZkdFSXFsbkZSU3FUUkhzYW45US10TkNVVUh0dVBHbGZwUzdMcHc4a0RCbUptTVJB?oc=5) | Google News PH | first seen 00:43 | heat 100 | position 1
+- [Sara Duterte in denial stage for clinging to VP post – Ridon - Inquirer.net](https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2VvN21xQUk5X2xyWlBFSkRaMW9lSWdNSDJBOV8ybm9UVngyOHhxM2RKSUx0eTI2UEo1TE1mbDBleEhSZ2ZOMGZVclpENjdvcmdyQXBmSWdBUlZld3p0NDQ3N05wVUJ4RkdxSGxYNmRETHk2ZDJXZy1jSEdjNlJGTktDV2VzN1hQWnhLRi1Ob3lRY1liVlFNdUFMUGHSAaIBQVVfeXFMT2Z5YWxSazNqMS1hcFdmdlg4RE5iOFhWc0FDVGJURkE4dkdHU0ZVVDJNTXYxc1NWUnpIXzkxVDlXaVRoVVBENHVicGN2WHFlalZSaFJ1SW5xSld2b3lPZFZRdnNYTzhxb0xGbmt6TTNBdFR5ZkdFSXFsbkZSU3FUUkhzYW45US10TkNVVUh0dVBHbGZwUzdMcHc4a0RCbUptTVJB?oc=5) | Google News PH | first seen 00:43 | heat 100 | position 2
 - [Trump says Rubio having ‘extremely good talks’ with Cuba in wake of US strikes - Politico](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNGFRS1NSMDJwM1M4ZUZuanlnZGFOQ2V1XzVGaUYyQ1FRUGdPa1h0Wjhzal9IWWNTNzdUbVNhSG9peWZOS2ZmeDJHUUUzUGhnUXBtRWUySENXdWFmRUNwcXQ3Q3FFOS1GOTBCZFhULUU4Tjl4R2V1bDVzUV9JNDdSOUVSVQ?oc=5) | Google News US | first seen 00:43 | heat 100 | position 1
+- [Two trials, youth with guns, AI - Philstar.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNU1OanJNY0RfU1c1Q1dfUEU0emgzbFVuOGZFRUxiVWpwTmgyU0xyS2cyRi1qTkhSYl8zU00xQ3dqQkkwRjlFREIzd2pHYXg2SVlkMFJ2WXdTc0xZS0lIWTI0OTE1TXJFT05qZWlCVlYyRjd6aV8ybkNLLUl1SHpWVDZiZUTSAYsBQVVfeXFMUFRRVVNCTmwwd0V0TmZTTF9NaXVEd3J1dzl3X0d6MXRENmtDeFBHdDk3SFFETUk3U3lpWTBsUk9TX2F0eHR4VE9BbUU3ZDZfQlFIYlVBb20wT1J3dlRxTklkbm1LS3NjbG5yMG5RcjdRYk9SU2J4QXFZQndDOXNvaWtGbVJUZU9DdEFaaw?oc=5) | Google News PH | first seen 00:43 | heat 100 | position 1
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) | Hacker News | first seen 03:08 | heat 97 | points 270, comments 42
+  Discussion: https://news.ycombinator.com/item?id=51120884
 - [Manistee woman charged in two break - ins](https://www.shorelinemedia.net/ludington_daily_news/news/crime/manistee-woman-charged-in-two-break-ins/article_4ded4765-9683-4d62-acdb-fdac5ee9cb96.html) | GDELT US | first seen 00:43 | heat 97
   shorelinemedia.net (United States)
 - [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | Hacker News | first seen 00:43 | heat 97 | points 1724, comments 859
   Discussion: https://news.ycombinator.com/item?id=51104011
-- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | Hacker News | first seen 00:43 | heat 93 | points 1313, comments 582
+- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | Hacker News | first seen 00:43 | heat 93 | points 1369, comments 603
   Discussion: https://news.ycombinator.com/item?id=51109070
+- [IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline) | Hacker News | first seen 03:08 | heat 93 | points 132, comments 58
+  Discussion: https://news.ycombinator.com/item?id=51121758
 - [Intense atmospheric river slams California with dangerous flash flooding, feet of snow and blizzard conditions - FOX Weather](https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2ZYQldMUTJ2MXdUQzZ1ekY2R0ZSbU82VDVzaVVYSl9YX29EejYwc0xLblMycEp5aFZxOXRXd1c3MmVQZ1RiRlo0RDczVnY5WVd3ZUYzSXdfa2VvRE10MkVGbjEwQnlfbVNZeUpwZ1JNaVhIY09VMEo4VXdXZHhkOGFXMzdjWDVTU3FXMmRVbFZuN2U3RTBNRjJiSXAteS03VEZYdlA4MEVqVXJ3TWZHZl9yTkNNWFo0dm5kcGlyQdIBxAFBVV95cUxOR3g1VTMwbGtHMVRHOHFiU21OQ3BhdlBPSWtubEdVQm1LN1pLMXZ3MU5qWnFPUUpQUi1POE9hQVJnRzBOT0xBSENnS0UyUHBkOWdlRDZySkN5ZDU0OGFrUU9BVnBwNUl5MWs0RWdkNnpQSC1vNDVVcFRnM2lBWjhHV1NTTFd4RGx3UXpkYzB5UjFIUDZVdi1KNjNVSFRpRndqV3FqODEzeWU5YTZNZ3I2ejM1MG5nSGZXbkJvVEFWQ1ZpQ0R1?oc=5) | Google News US | first seen 00:43 | heat 93 | position 2
+- [Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm - NBC News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFp1ZkRZcHprZzVqZkViTDZFX0hrQlFnWEJIeWdLbVZCejl2dHpGQjhaMTRQNVY3a0dOTGp4WDJheEQ0TXlxcXl5cjRMNWFid0l4RWdScU9EUVhtS3NZLWw1QUx3dHlJY2hsVlpSN2J0Rk5OYm1Ud1pnaHVsazJwQ0Q1dEZTNzhfQ2Zza2g1NFZ0cFFPZmhOY2M1ZjJpUVdLYUdfcmlR?oc=5) | Google News US | first seen 03:08 | heat 93 | position 2
 - [Unarmed woman fatally shot by Oregon police officer](https://www.nj.com/news/2026/12/woman-killed-by-oregon-police-on-christmas-trip-was-unarmed-investigators-say.html) | GDELT US | first seen 00:43 | heat 93
   nj.com (United States)
-- [Upsilon welcomes CIDG referral to DOJ, seeks 2nd autopsy - Philippine News Agency](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVZ0dFlhMGdUY0VnQVpwOEQ3bVJWMW1BTW43dTduc3VLcGNtSDFxaG4wRzNPbXVlV1FSdnV2dDh5YTVjbHJ1emtSM0hMRk9Gd2RhbERwTF9Ba2dVRDBSVjBSaVF1djR4UmIwcVRuc1NBYkpoWVRRSDlNLURPd1pGUjZWSURUTHA0OUtzVkFtTQ?oc=5) | Google News PH | first seen 00:43 | heat 93 | position 2
+- [Upsilon welcomes CIDG referral to DOJ, seeks 2nd autopsy - Philippine News Agency](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVZ0dFlhMGdUY0VnQVpwOEQ3bVJWMW1BTW43dTduc3VLcGNtSDFxaG4wRzNPbXVlV1FSdnV2dDh5YTVjbHJ1emtSM0hMRk9Gd2RhbERwTF9Ba2dVRDBSVjBSaVF1djR4UmIwcVRuc1NBYkpoWVRRSDlNLURPd1pGUjZWSURUTHA0OUtzVkFtTQ?oc=5) | Google News PH | first seen 00:43 | heat 93 | position 4
 - [From private citizen to still VP : Sara Duterte echoes supporter false claims](https://interaksyon.philstar.com/politics-issues/2026/12/30/324248/sara-duterte-supporters-vice-president-claim/) | GDELT PH | first seen 00:43 | heat 91
   interaksyon.philstar.com (Philippines)
-- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | Hacker News | first seen 00:43 | heat 90 | points 245, comments 149
+- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | Hacker News | first seen 00:43 | heat 90 | points 316, comments 189
   Discussion: https://news.ycombinator.com/item?id=51117176
 - [Unarmed woman fatally shot by Oregon police officer](https://www.al.com/news/2026/12/woman-killed-by-oregon-police-on-christmas-trip-was-unarmed-investigators-say.html) | GDELT US | first seen 00:43 | heat 90
   al.com (United States)
-- ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/) | Hacker News | first seen 00:43 | heat 87 | points 92, comments 58
+- ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/) | Hacker News | first seen 00:43 | heat 87 | points 318, comments 182
   Discussion: https://news.ycombinator.com/item?id=51119124
+- [Calabarzon police destroy P1.3 million illegal firecrackers - Inquirer.net](https://news.google.com/rss/articles/CBMingFBVV95cUxNZW9FZDQxYjNkaVVrS0t6N1ZoRjRJUWpLS01nMUJKQXF0SUVhX1IyejE5RFVZLTFpMzFBTU9JX1hjSzFkRkt3VDE2T05RamI5RVJNb0YyX01ibm1XNXc5ZzhyQkRTZldBdGFzb3ZJRVZ3UFFmN2UyTU1Zb1hta0VzckszaEtmTFdwYi1JZXBRX3JoaWtmVGlhYnpoSG9TZ9IBowFBVV95cUxOZTFaM2twa3E2QnBLQkJmY29fUmtzdEhNMDNBYmtTQmpJR2hvNmJKM2xfbEtPV1NwUUxaM2Fxc2w3OElhZXJ0ODhuREkwYWhsa3ZUa3pkWXo4bmg2YXh0WWt6WDVNWV8xdzk5azdBT04xNFRLTDBQUWNzLUszTk5DUTlXb3poNGJnaWJmR2UtcW9IaFdweUw4RWhSZ2p3VmY0ZEtr?oc=5) | Google News PH | first seen 00:43 | heat 87 | position 3
+- [Embracing USB-C](https://chuck.is/usb-c/) | Hacker News | first seen 03:08 | heat 87 | points 129, comments 53
+  Discussion: https://news.ycombinator.com/item?id=51121362
 - [From Venezuela to Cuba, Trump promised change. Now, people wait - USA Today](https://news.google.com/rss/articles/CBMingFBVV95cUxOZXBYWjdJQkQ0Q0tGNFJodkhCVGVWUHdvakN5ZkpvbnhrckdtUlFXSnhadFhmYTNacGkyNW5TWnNxdlV1LWdkRERDdmVIUkw4SVVsRUJqVENBeTk2ZGV0NHBPVUdkWkN6c2p4Q2xkaU1Ua3B4X05ncTJnX3F1MENHQzJvT0ZOc2hGdTFOQ2hQcmpVZW1sS0RKUHh1cjVtZw?oc=5) | Google News US | first seen 00:43 | heat 87 | position 3
-- [Two trials, youth with guns, AI - Philstar.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNU1OanJNY0RfU1c1Q1dfUEU0emgzbFVuOGZFRUxiVWpwTmgyU0xyS2cyRi1qTkhSYl8zU00xQ3dqQkkwRjlFREIzd2pHYXg2SVlkMFJ2WXdTc0xZS0lIWTI0OTE1TXJFT05qZWlCVlYyRjd6aV8ybkNLLUl1SHpWVDZiZUTSAYsBQVVfeXFMUFRRVVNCTmwwd0V0TmZTTF9NaXVEd3J1dzl3X0d6MXRENmtDeFBHdDk3SFFETUk3U3lpWTBsUk9TX2F0eHR4VE9BbUU3ZDZfQlFIYlVBb20wT1J3dlRxTklkbm1LS3NjbG5yMG5RcjdRYk9SU2J4QXFZQndDOXNvaWtGbVJUZU9DdEFaaw?oc=5) | Google News PH | first seen 00:43 | heat 87 | position 3
+- [INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5) | Google News US | first seen 03:08 | heat 87 | position 3
 - [Unarmed woman fatally shot by Oregon police officer](https://www.syracuse.com/us-news/2026/12/woman-killed-by-oregon-police-on-christmas-trip-was-unarmed-investigators-say.html) | GDELT US | first seen 00:43 | heat 87
   syracuse.com (United States)
-- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | Hacker News | first seen 00:43 | heat 83 | points 729, comments 488
+- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | Hacker News | first seen 00:43 | heat 83 | points 780, comments 518
   Discussion: https://news.ycombinator.com/item?id=51109767
 - [Unarmed woman fatally shot by Oregon police officer - lehighvalleylive . com](https://www.lehighvalleylive.com/news/2026/12/woman-killed-by-oregon-police-on-christmas-trip-was-unarmed-investigators-say.html) | GDELT US | first seen 00:43 | heat 83
   lehighvalleylive.com (United States)
@@ -42,65 +54,81 @@ Time zone: Asia/Manila. Collected over 1 runs; 380 unique items. Every entry lin
   philstar.com (Philippines)
 - ['Relentless' El Niño storms saturating hillsides, creating a recipe for disaster - Yahoo](https://news.google.com/rss/articles/CBMikwFBVV95cUxONFZUV3M2MWlsZnhxY3h0NW9hdjRYYlhSZ0NNeU9OMm1ZYWhiQTgtRnM1b1JST1hFSE5ZU2VDWXhzOUdDTGN4WFQyNHR1Sk5EcnRFY0FYcXVXRUs3aHlWMDdZY2FhRUMtWE5QcUk5Wmhnd01LSktxSnNudGh0RFZPMmhSSk5SZUgyaGpYOUF6WS13WWs?oc=5) | Google News US | first seen 00:43 | heat 80 | position 4
 - [40 people affected, 1 injured in Tondo fire - Manila Bulletin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9vTzdWY3pIWnltMU5zZlJCeW5PM1FtOS1fMTVPV2dqR1dNRy0wUFhRSEFkYVVJZnNKMU5uYWRrMmc4X00tZWZoVndnNW13YUsyY1NNRmVSWVV4VVNBdW1BRDd6Wk1ucGkxRzlNVk1aX1dqVnNoSDdJSFVmTQ?oc=5) | Google News PH | first seen 00:43 | heat 80 | position 4
-- [Europe's Electricity, Live](https://380kv.eu/) | Hacker News | first seen 00:43 | heat 80 | points 848, comments 394
+- [Europe's Electricity, Live](https://380kv.eu/) | Hacker News | first seen 00:43 | heat 80 | points 872, comments 400
   Discussion: https://news.ycombinator.com/item?id=51106419
+- [Snap joins Meta in striking historic social media settlement over child safety - Axios](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VVHdZdzRMTmZpZ0s0NjJNejhqNXV2SGZBVkZxby1oYjNfWkhwNzZiUVhsUENXd0I3MFM1MmQwQTZ4UkY4UkRQaUJyZG9qcUZtS01rRlpMczZweUpCWl9EaExwb1pvZU1QN1BDY0d2TEdDMWZG?oc=5) | Google News US | first seen 03:08 | heat 80 | position 4
 - [Unarmed woman fatally shot by Oregon police officer](https://www.silive.com/nation/2026/12/woman-killed-by-oregon-police-on-christmas-trip-was-unarmed-investigators-say.html) | GDELT US | first seen 00:43 | heat 80
   silive.com (United States)
-- [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color (video)](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) | Hacker News | first seen 00:43 | heat 77 | points 80, comments 27
+- [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color (video)](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) | Hacker News | first seen 00:43 | heat 77 | points 139, comments 38
   Discussion: https://news.ycombinator.com/item?id=51118740
 - [Lindsay Clancy defense wants camera in courtroom for accurate record – Macomb Daily](https://www.macombdaily.com/2026/12/30/lindsay-clancy-defense-wants-camera-in-courtroom-for-accurate-record/) | GDELT US | first seen 00:43 | heat 77
   macombdaily.com (United States)
-- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) | Hacker News | first seen 00:43 | heat 73 | points 235, comments 84
+- [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) | Hacker News | first seen 03:08 | heat 77 | points 111, comments 41
+  Discussion: https://news.ycombinator.com/item?id=51120843
+- [61% of fireworks victims are minors — DOH - The Manila Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNElBLWxFdHd3TmYxY1dpYWRKMWJrOXM3dFdlbnQzMGlyY2JoM3ZubHBGQXBPZ1hlR3R0SXJFNU9KTTZPYUhRLWxMR2F0eThEZzhaV0luZExzU0ljbVhGOXB3dXVUQjdYd1BlZlhBRk9FQUw4aERRbFg0X3NZMTlyaEpMQWxFSXk2TFJYcnNtWjFxRG8z0gGaAUFVX3lxTE9aMTY4ZHIzX2pSNGp1QUctMzhxZ3VLTWxEUEhqazR2T0FYMXd6b0d0VjhQOVNIRVRsSk9ZUEJkQ1VvRzc1dXQwbzFtb1FlRUtVWk5uaWkwYWhXRGxia3VoSWdLRm9WSnE3N3dqX0ZRMVNMbU45WGFuMl9GNEFRY1hsSGI2X1pjbmJhVjhOTVNEdngwWnM2d0ZLeWc?oc=5) | Google News PH | first seen 00:43 | heat 73 | position 5
+- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) | Hacker News | first seen 00:43 | heat 73 | points 274, comments 90
   Discussion: https://news.ycombinator.com/item?id=51115249
-- [Calabarzon police destroy P1.3 million illegal firecrackers - Inquirer.net](https://news.google.com/rss/articles/CBMingFBVV95cUxNZW9FZDQxYjNkaVVrS0t6N1ZoRjRJUWpLS01nMUJKQXF0SUVhX1IyejE5RFVZLTFpMzFBTU9JX1hjSzFkRkt3VDE2T05RamI5RVJNb0YyX01ibm1XNXc5ZzhyQkRTZldBdGFzb3ZJRVZ3UFFmN2UyTU1Zb1hta0VzckszaEtmTFdwYi1JZXBRX3JoaWtmVGlhYnpoSG9TZ9IBowFBVV95cUxOZTFaM2twa3E2QnBLQkJmY29fUmtzdEhNMDNBYmtTQmpJR2hvNmJKM2xfbEtPV1NwUUxaM2Fxc2w3OElhZXJ0ODhuREkwYWhsa3ZUa3pkWXo4bmg2YXh0WWt6WDVNWV8xdzk5azdBT04xNFRLTDBQUWNzLUszTk5DUTlXb3poNGJnaWJmR2UtcW9IaFdweUw4RWhSZ2p3VmY0ZEtr?oc=5) | Google News PH | first seen 00:43 | heat 73 | position 5
 - [Chelsea Manalo engaged to Filipino - American actor Cole Micek](https://www.philstar.com/lifestyle/fashion-and-beauty/2026/12/30/2580012/chelsea-manalo-engaged-filipino-american-actor-cole-micek) | GDELT PH | first seen 00:43 | heat 73
   philstar.com (Philippines)
 - [EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5) | Google News US | first seen 00:43 | heat 73 | position 5
+- [Lindsay Clancy heads to court as attorneys prepare for a second trial - WBUR](https://news.google.com/rss/articles/CBMipwFBVV95cUxOWm1jNkJaS3NRbHZMQmgtM1J6RWs1RDJZQ1Jmd21hMkQzTDBDZVdvU1dDZXpLZFcxSG40bk13ZEc4dUkxR3JIa3N4X21WV3BjZlRVQllUWDlWX1hIT3lxTVhoeGJIcjZMejlnMG4tX2lncFhYZ2Y3aHJjZE4zOFE5V0hMSkNTZnh0VFFRc0JwaUZGb3dvTER3Vkdsak1xdkx1ZjdGU2tkTQ?oc=5) | Google News US | first seen 00:43 | heat 73 | position 5
 - [Milwaukee fatal stabbing : Woman charged in death of husband](https://www.fox6now.com/news/milwaukee-fatal-stabbing-alexia-walker-charged) | GDELT US | first seen 00:43 | heat 73
   fox6now.com (United States)
 - [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) | Hacker News | first seen 00:43 | heat 70 | points 575, comments 145
   Discussion: https://news.ycombinator.com/item?id=51105330
 - [The Source |Harlem Karen Calls Police On The Wire Cast During 20th Anniversary Photoshoot , Exposing A Familiar Reality For Black Men In America](https://thesource.com/2026/12/30/harlem-karen-calls-police-on-the-wire-cast-during-20th-anniversary-photoshoot-exposing-a-familiar-reality-for-black-men-in-america/) | GDELT US | first seen 00:43 | heat 70
   thesource.com (United States)
-- [61% of fireworks victims are minors — DOH - The Manila Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNElBLWxFdHd3TmYxY1dpYWRKMWJrOXM3dFdlbnQzMGlyY2JoM3ZubHBGQXBPZ1hlR3R0SXJFNU9KTTZPYUhRLWxMR2F0eThEZzhaV0luZExzU0ljbVhGOXB3dXVUQjdYd1BlZlhBRk9FQUw4aERRbFg0X3NZMTlyaEpMQWxFSXk2TFJYcnNtWjFxRG8z0gGaAUFVX3lxTE9aMTY4ZHIzX2pSNGp1QUctMzhxZ3VLTWxEUEhqazR2T0FYMXd6b0d0VjhQOVNIRVRsSk9ZUEJkQ1VvRzc1dXQwbzFtb1FlRUtVWk5uaWkwYWhXRGxia3VoSWdLRm9WSnE3N3dqX0ZRMVNMbU45WGFuMl9GNEFRY1hsSGI2X1pjbmJhVjhOTVNEdngwWnM2d0ZLeWc?oc=5) | Google News PH | first seen 00:43 | heat 67 | position 6
+- [Withings' reverses banning GrapheneOS after pressure](https://support.withings.com/hc/en-us/community/posts/54581480694033) | Hacker News | first seen 03:08 | heat 70 | points 59, comments 13
+  Discussion: https://news.ycombinator.com/item?id=51121469
 - [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) | Hacker News | first seen 00:43 | heat 67 | points 350, comments 31
   Discussion: https://news.ycombinator.com/item?id=51111927
-- [Lindsay Clancy heads to court as attorneys prepare for a second trial - WBUR](https://news.google.com/rss/articles/CBMipwFBVV95cUxOWm1jNkJaS3NRbHZMQmgtM1J6RWs1RDJZQ1Jmd21hMkQzTDBDZVdvU1dDZXpLZFcxSG40bk13ZEc4dUkxR3JIa3N4X21WV3BjZlRVQllUWDlWX1hIT3lxTVhoeGJIcjZMejlnMG4tX2lncFhYZ2Y3aHJjZE4zOFE5V0hMSkNTZnh0VFFRc0JwaUZGb3dvTER3Vkdsak1xdkx1ZjdGU2tkTQ?oc=5) | Google News US | first seen 00:43 | heat 67 | position 6
+- [Putin admits 'responsibility' for missile entering Finland - Philstar.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHF6d0lwS2NpN2dSN3BBS1VsU2ZXaEpjaFd6MmZSamxkeE05MGFmSms0M3ZzVWo1Q2NoTlhYa0VCOFpSbElQZ29kaHNUeVFvOWZfRElsMnZvZWNIQ2R1blFQbHVkZG43c3VVcUpNcVNKdklXY2piazZLOXFrdXFyREVXUjlYbmllOHp0aGZoQ3cwT3BTUTk2b0ZlQ1hOdDNQQkV2bg?oc=5) | Google News PH | first seen 03:08 | heat 67 | position 6
+- [SpaceX covertly used Anthropic AI to train Grok, New York Times reports](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/) | Hacker News | first seen 03:08 | heat 67 | points 36, comments 12
+  Discussion: https://news.ycombinator.com/item?id=51121955
+- [Trump speaks with Putin before latest holiday ceasefire in Russia’s war on Ukraine - Politico](https://news.google.com/rss/articles/CBMifEFVX3lxTE1zcHVTN2hHbFZzRXpjUGlsZXFnLTBrSm9SdnJNS1V4NXNLRFVtajB1SHlvM3NuUzI1NU1KdktNNmVoR2JjdHFSZE1xZkRnTEVmZ3dPdjcxclNEa0NmRnZjOW50bmxhMklWN05YS1VaR053bWdtcTUzQ3NMS3k?oc=5) | Google News US | first seen 03:08 | heat 67 | position 6
 - [What If We Just Raced Sperm ?: Inside the World Weirdest New Sport](https://www.esquire.com/uk/culture/a74758496/sperm-racing/) | GDELT US | first seen 00:43 | heat 67
   esquire.com (United States)
 - [1 % rent increase cap extended through 2027](https://www.philstar.com/business/2026/12/30/2580015/1-rent-increase-cap-extended-through-2027) | GDELT PH | first seen 00:43 | heat 64
   philstar.com (Philippines)
-- [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/) | Hacker News | first seen 00:43 | heat 63 | points 41, comments 29
+- [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/) | Hacker News | first seen 00:43 | heat 63 | points 78, comments 59
   Discussion: https://news.ycombinator.com/item?id=51119282
 - [Witness describes aftermath of deadly Burns police shooting of unarmed woman](https://www.kptv.com/2026/12/30/witness-describes-aftermath-deadly-burns-police-shooting/) | GDELT US | first seen 00:43 | heat 63
   kptv.com (United States)
-- [986 Tarlac farmers get DA's fuel aid - Philippine News Agency](https://news.google.com/rss/articles/CBMidEFVX3lxTE1id0dEeXJOVHZhMDBfOU1MZDROdTdMS0dDZ3V4ZzhYTDdpSDRpNUpjSDUxT3cyeW43X0dNRjlMU0thYVRZLW85dHNyTzJJMlpRaVMwOFdyMTdoM255V1dXdHgwam9YenBHd1l2V0EtWlNwS3Vu?oc=5) | Google News PH | first seen 00:43 | heat 60 | position 7
-- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) | Hacker News | first seen 00:43 | heat 60 | points 153, comments 51
+- [986 Tarlac farmers get DA's fuel aid - Philippine News Agency](https://news.google.com/rss/articles/CBMidEFVX3lxTE1id0dEeXJOVHZhMDBfOU1MZDROdTdMS0dDZ3V4ZzhYTDdpSDRpNUpjSDUxT3cyeW43X0dNRjlMU0thYVRZLW85dHNyTzJJMlpRaVMwOFdyMTdoM255V1dXdHgwam9YenBHd1l2V0EtWlNwS3Vu?oc=5) | Google News PH | first seen 00:43 | heat 60 | position 10
+- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) | Hacker News | first seen 00:43 | heat 60 | points 182, comments 59
   Discussion: https://news.ycombinator.com/item?id=51115843
 - [Florida Bear Caught on Camera Stealing 40lb Bag of Dog Food from Front Porch](https://945rocks.iheart.com/content/2026-12-30-florida-bear-caught-on-camera-stealing-40lb-bag-of-dog-food-from-front-porch/) | GDELT US | first seen 00:43 | heat 60
   945rocks.iheart.com (United States)
 - [Trump has few paths to victory in Cuba - Politico](https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2UxaFJkZVlScThaU1V2TlY3Sk1leFl4aVRqTllKS05rV3ZyRHJHYjhGa1pucXhWR0t5bEtLZkRacThLZWdveTh1d3VLQkhnVi1lNVQycS1NeGlhcDBXcENuZzR2NnMxd05IVzNnalItVGZHQTl1VWZQOGUwUE1hRDhoay1JT3p2cEVnWDU4LUdKVGdSdFE?oc=5) | Google News US | first seen 00:43 | heat 60 | position 7
-- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) | Hacker News | first seen 00:43 | heat 57 | points 817, comments 548
+- [US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure - CNN](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1wZVFOWVlGLWpXZGFJYWM4bUZQZ1luMEt3eHFja3NObmZIZ2VzRFAtUlE2N2ttR0h5NTdTVWctbVhHS2hoQ3gxX1Y3YThIWDlOeWhwVGNicmY0dFJFRXhMNERrdVlFcFI4cnpwZ0R1MnRDVnRlbl9VV1o5c3ZQZEoteTZDMktpcU5MamF3?oc=5) | Google News US | first seen 03:08 | heat 60 | position 7
+- [‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters - The Guardian](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEFTRWgzYktYdm1DbV9PUE9BQkNDQTBlaHZrSmNkbWtydnB2TnhHNExQakhzX09rZlhHUzE2bWkwcGI5Q3BLVEtUYklfM1BuZ0ZkYW0wNDJDYVBicG1fbWxDRDFvcDllOG5wZkRVbnBKNnRkdVFxcmFSZUtNUnRXbVcxUVhQZmxRUmdSaWp1VU1ZbExTaTlEUHVwdV9YdHpjUmZsN3RWTTFDV0wyeGJHUXBScw?oc=5) | Google News PH | first seen 00:43 | heat 60 | position 7
+- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) | Hacker News | first seen 00:43 | heat 57 | points 943, comments 648
   Discussion: https://news.ycombinator.com/item?id=51090202
 - [Florida Bear Caught on Camera Stealing 40lb Bag of Dog Food from Front Porch | 100 . 7 WFLA](https://wflafm.iheart.com/featured/florida-news/content/2026-12-30-florida-bear-caught-on-camera-stealing-40lb-bag-of-dog-food-from-front-porch/) | GDELT US | first seen 00:43 | heat 57
   wflafm.iheart.com (United States)
+- [Software Isn't Having a Comeback. Cybersecurity Is](https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/) | Hacker News | first seen 03:08 | heat 57 | points 40, comments 31
+  Discussion: https://news.ycombinator.com/item?id=51121682
 - [Former OpenAI , Anthropic researchers detail effort to lower safety standards , court documents show](https://www.rappler.com/technology/features/former-openai-anthropic-researchers-detail-effort-lower-safety-standards/) | GDELT PH | first seen 00:43 | heat 55
   rappler.com (Philippines)
+- ['Artificial' Is the True, Terrifying Sequel to 'The Social Network'](https://www.gq.com/story/artificial-movie-the-social-network) | Hacker News | first seen 03:08 | heat 53 | points 41, comments 27
+  Discussion: https://news.ycombinator.com/item?id=51121539
 - [Florida Bear Caught on Camera Stealing 40lb Bag of Dog Food from Front Porch | NewsRadio WFLA](https://wflanews.iheart.com/featured/florida-news/content/2026-12-30-florida-bear-caught-on-camera-stealing-40lb-bag-of-dog-food-from-front-porch/) | GDELT US | first seen 00:43 | heat 53
   wflanews.iheart.com (United States)
 - [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) | Hacker News | first seen 00:43 | heat 53 | points 378, comments 61
   Discussion: https://news.ycombinator.com/item?id=51106581
 - [Man shot by ICE agent in San Antonio suffers stroke in hospital, lawyer says - CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeTFUalV0NTRuTDdDdXlGOXlHRDhNTnNoSWVJQnIxdVZoSkU1bzltZDN4ZVdCNlQ2Vko3SlNFS1lSQURLS3p3VjZXdnFzRUcwN05SLUxkd1ktbkx3a05yYU5yTTlheWpVNHlMVXhCYTJsVVZERkdqMTJ6SXYwam1TVy1hTTdfYTBCcE1PYUsyMDdlLS1faDU0?oc=5) | Google News US | first seen 00:43 | heat 53 | position 8
-- [Marcos to Pinoys: Fulfill Rizal’s aspirations - Philstar.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNckFPOHFaUmUtR0FIRTdpV0FvWE02RVdueURuQjBBWlZnMmhzVWtoY0lxVkMtaXNsSXNreDE2Rkw5aUtHNTMyb19JWllKdVIzYnc0VVNEaUFNWHVBdEduSm1WN3gtRzVXTVY4QUlvY05ZeEptcFNfcXlCRG9IQnhUSElPRGdjWWxaLXEtRldSX0VIa3NNTldISW5B0gGgAUFVX3lxTE5Kek9Vam1EVHUxS3R5WnVXcHdHZjFJN1kzTk56cXVvVzJwQ2QtelFyNVFpMzByaHZLNGpfMUNsbkNnZ0owMXJXM2Mza05BSzl3elIyRUp5a2pwVFFBczMyeGNFM29jNW9seUdSWXFzNVk0Rm5aRUFUWnNMYXFIYURGcTNCQkdaRVNDTGZneDZTTEhJam80UjBIbUpqb3hZZHQ?oc=5) | Google News PH | first seen 00:43 | heat 53 | position 8
+- [Marcos to Pinoys: Fulfill Rizal’s aspirations - Philstar.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNckFPOHFaUmUtR0FIRTdpV0FvWE02RVdueURuQjBBWlZnMmhzVWtoY0lxVkMtaXNsSXNreDE2Rkw5aUtHNTMyb19JWllKdVIzYnc0VVNEaUFNWHVBdEduSm1WN3gtRzVXTVY4QUlvY05ZeEptcFNfcXlCRG9IQnhUSElPRGdjWWxaLXEtRldSX0VIa3NNTldISW5B0gGgAUFVX3lxTE5Kek9Vam1EVHUxS3R5WnVXcHdHZjFJN1kzTk56cXVvVzJwQ2QtelFyNVFpMzByaHZLNGpfMUNsbkNnZ0owMXJXM2Mza05BSzl3elIyRUp5a2pwVFFBczMyeGNFM29jNW9seUdSWXFzNVk0Rm5aRUFUWnNMYXFIYURGcTNCQkdaRVNDTGZneDZTTEhJam80UjBIbUpqb3hZZHQ?oc=5) | Google News PH | first seen 00:43 | heat 53 | position 9
+- [Novena masses set for Black Nazarene feast - Philstar.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVU5SZXIxUnBfU05VOVhNUzlsb05SUTNBTzFQdFUtSjk5OWstendDMjh2c1hEeURNRXVEdEdTZVh2VUxQbi00QTJBRVIwQzJKa2pYbnlYdGpFVGxMdnIwQlVlbHFHX2JuSkp5bEVZSjNVOS00NXNFTV9ZYXJHSkk0M0RzdzlsSGR6RF9SWk0yOUU0RknSAZoBQVVfeXFMTTZ6bzhuX1RPTlpKLXR2Rzd4SlZiYzRBQ0d3QXYwWGI5VU9SRTlNNjlCaWlkTk5mSENTZko0OG9pcm55S1pLVWltVTQ2YUlGRzJOYkRJTUdrQzF0Y0tId3VZZ28ya1ZUcUVycEJ0QU1OdnZwTDdESFBLTW1PLWVnRWVIam5PTE5hZUJ5dzdHMGZMZTBzdHI2aXVKZw?oc=5) | Google News PH | first seen 00:43 | heat 53 | position 8
+- [The ‘shocking numbers’ that reveal the toll of ICE’s mass detention surge - Politico](https://news.google.com/rss/articles/CBMingFBVV95cUxNSHlsZlVRbm5mWGVVN3o3Y3R6Q0JuUDBJUUdSbS1zTkV0b2NUekpfMVl0SXMwNVJGeUFUVEM4el8wdWJGOHI4R0dOMEZ3X1BITFE4a1lSZTZBcW5hSVYxMkY1c1lha1hiSHE2d0duMW5hX1FNemMyV3hqZlZjT0dVR0ZGNEMxa2VRV3d6dEhtelJMNFdtSXdvcE1iLWtqdw?oc=5) | Google News US | first seen 03:08 | heat 53 | position 8
 - [Florida Bear Caught on Camera Stealing 40lb Bag of Dog Food from Front Porch | Newsradio WFLA Orlando](https://wflaorlando.iheart.com/featured/florida-news/content/2026-12-30-florida-bear-caught-on-camera-stealing-40lb-bag-of-dog-food-from-front-porch/) | GDELT US | first seen 00:43 | heat 50
   wflaorlando.iheart.com (United States)
 - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers) | Hacker News | first seen 00:43 | heat 50 | points 373, comments 250
   Discussion: https://news.ycombinator.com/item?id=51105149
 - [Florida Bear Caught on Camera Stealing 40lb Bag of Dog Food from Front Porch | Vero Patriot](https://veropatriot.iheart.com/featured/florida-news/content/2026-12-30-florida-bear-caught-on-camera-stealing-40lb-bag-of-dog-food-from-front-porch/) | GDELT US | first seen 00:43 | heat 47
   veropatriot.iheart.com (United States)
-- [Novena masses set for Black Nazarene feast - Philstar.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVU5SZXIxUnBfU05VOVhNUzlsb05SUTNBTzFQdFUtSjk5OWstendDMjh2c1hEeURNRXVEdEdTZVh2VUxQbi00QTJBRVIwQzJKa2pYbnlYdGpFVGxMdnIwQlVlbHFHX2JuSkp5bEVZSjNVOS00NXNFTV9ZYXJHSkk0M0RzdzlsSGR6RF9SWk0yOUU0RknSAZoBQVVfeXFMTTZ6bzhuX1RPTlpKLXR2Rzd4SlZiYzRBQ0d3QXYwWGI5VU9SRTlNNjlCaWlkTk5mSENTZko0OG9pcm55S1pLVWltVTQ2YUlGRzJOYkRJTUdrQzF0Y0tId3VZZ28ya1ZUcUVycEJ0QU1OdnZwTDdESFBLTW1PLWVnRWVIam5PTE5hZUJ5dzdHMGZMZTBzdHI2aXVKZw?oc=5) | Google News PH | first seen 00:43 | heat 47 | position 9
 - [Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty - AP News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0?oc=5) | Google News US | first seen 00:43 | heat 47 | position 9
-- [Who Gets the Moon's Radio Spectrum?](https://spectrum.ieee.org/moon-radio-spectrum) | Hacker News | first seen 00:43 | heat 47 | points 23, comments 0
+- [Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say - CBS News](https://news.google.com/rss/articles/CBMifEFVX3lxTFBsNktCOGs1STdUMlV5Rld6dU1JM3RJOTZwVHFrUjZpMl95UjdJYVljZWFFNlJrOEE1RE1pVEIzX2lLdDRSQS11VXJ3Tk9hSXhtcGFYazF2TGhUWG1KalhYS1E2RDdERHBlMEFQQnVhd3g1SktFT1RYWXV6X24?oc=5) | Google News US | first seen 03:08 | heat 47 | position 9
+- [Who Gets the Moon's Radio Spectrum?](https://spectrum.ieee.org/moon-radio-spectrum) | Hacker News | first seen 00:43 | heat 47 | points 54, comments 12
   Discussion: https://news.ycombinator.com/item?id=51119713
 - [From suing ABS - CBN to signing its rescue papers : What changed for Piki Lopez ?](https://www.rappler.com/business/from-suing-abs-cbn-to-signing-rescue-papers-what-changed-for-piki-lopez/) | GDELT PH | first seen 00:43 | heat 45
   rappler.com (Philippines)
@@ -113,7 +141,7 @@ Time zone: Asia/Manila. Collected over 1 runs; 380 unique items. Every entry lin
   wccfradio.iheart.com (United States)
 - [String operations are evil](https://boppreh.com/strings) | Hacker News | first seen 00:43 | heat 40 | points 243, comments 122
   Discussion: https://news.ycombinator.com/item?id=51110347
-- [‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters - The Guardian](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEFTRWgzYktYdm1DbV9PUE9BQkNDQTBlaHZrSmNkbWtydnB2TnhHNExQakhzX09rZlhHUzE2bWkwcGI5Q3BLVEtUYklfM1BuZ0ZkYW0wNDJDYVBicG1fbWxDRDFvcDllOG5wZkRVbnBKNnRkdVFxcmFSZUtNUnRXbVcxUVhQZmxRUmdSaWp1VU1ZbExTaTlEUHVwdV9YdHpjUmZsN3RWTTFDV0wyeGJHUXBScw?oc=5) | Google News PH | first seen 00:43 | heat 40 | position 10
+- [The year in Trump’s immigration crackdown: Record arrests, fatal shootings, by the numbers - NBC News](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbHdFa0RXZzhacU1DVTd5MjNXYmNob1pUUV92SjBpMWJKekRqWk92dXFZWmkybmlxc3J4aEN5WWhGU2VOd2NINHEtV09mUDltZ0xYSVl4U0dPUEJxTnExQjJYLXNIMkJzOXg4NDJiTlFQOEpLaXM2YWlVMVN2RVozZzdWVVV3OVRVRXAweUNoMlVjazRkXzhJTUozN2w?oc=5) | Google News US | first seen 03:08 | heat 40 | position 10
 - [New music from Zach Bryan appears imminent as singer shares mysterious teaser for upcoming song](https://www.foxnews.com/outkick-culture/new-music-zach-bryan-appears-imminent-singer-shares-mysterious-teaser-upcoming-song) | GDELT US | first seen 00:43 | heat 37
   foxnews.com (United States)
 - [We have forgotten that privacy is a means, not a goal (video)](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal) | Hacker News | first seen 00:43 | heat 37 | points 254, comments 163
@@ -125,9 +153,12 @@ Time zone: Asia/Manila. Collected over 1 runs; 380 unique items. Every entry lin
   Discussion: https://news.ycombinator.com/item?id=51104864
 - [The Autopsy of the Crazed SF Woman Who Attacked an Off - Duty Federal Officer Has Been Released](https://wcbm.com/national-headline/the-autopsy-of-the-crazed-sf-woman-who-attacked-an-off-duty-federal-officer-has-been-released/) | GDELT US | first seen 00:43 | heat 33
   wcbm.com (United States)
+- [Trump promises a 'free Cuba' at meeting of Latin American allies - NPR](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTV4enNsSEpqRGl2ZGVoMHlJSFZGWXVWb0I5WmJtQUxjMy1sRzBwOURlYU5SWG85NmllQnlwODd1OEthWmJwZXZzb1g0UzFPMWF1VUltalk1SlFhbGpOTDlvbUZVbE5kNWMteXkwWVN0Z2djSFg2alhPQTMzNUpBdXJXNG1mYmhPMHVEalFR?oc=5) | Google News US | first seen 03:08 | heat 33 | position 11
 - [Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5) | Google News US | first seen 00:43 | heat 33 | position 11
-- [1700 rave tapes from 1988-1995 uploaded to Internet Archive](https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to) | Hacker News | first seen 00:43 | heat 30 | points 289, comments 211
+- [1700 rave tapes from 1988-1995 uploaded to Internet Archive](https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to) | Hacker News | first seen 00:43 | heat 30 | points 333, comments 222
   Discussion: https://news.ycombinator.com/item?id=51094394
+- [All Oru woodburning stove monitors recalled](https://www.getoru.com/recall#refund) | Hacker News | first seen 03:08 | heat 30 | points 11, comments 5
+  Discussion: https://news.ycombinator.com/item?id=51121923
 - [Drone helps Anne Arundel County Police locate , arrest 3 car thief suspects](https://wcbm.com/local-story/drone-helps-anne-arundel-county-police-locate-arrest-3-car-thief-suspects/) | GDELT US | first seen 00:43 | heat 30
   wcbm.com (United States)
 - [4 Key Bets Creator Economy Investors Piled $7 Billion Into](https://www.businessinsider.com/4-key-bets-creator-economy-investors-piled-7-billion-into-2026-12) | GDELT US | first seen 00:43 | heat 27
@@ -137,236 +168,268 @@ Time zone: Asia/Manila. Collected over 1 runs; 380 unique items. Every entry lin
 - [Confetti fills Times Square ahead of New Year's Eve - Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE5MdjZxNGZXX0ZLNlFORFdpMklORlhOd3BfbHFxUHY0S0gxQjJQYm1nMUF5NHE0N1JvNEt1QUlwczl4S2RfNGVMMVNIQTNMcnQzZWFUbElPVDRVa3RlcGlqR2k3clB1aTVhelpXVU95YklKaFZ0bEp5cmNKZFJsSFk?oc=5) | Google News PH | first seen 00:43 | heat 27 | position 12
 - [HashKey Exchange Completes First Phase of Cold Wallet Migration to Prepare for Post - Quantum Threats](http://www.philippinetimes.com/news/279533389/hashkey-exchange-completes-first-phase-of-cold-wallet-migration-to-prepare-for-post-quantum-threats) | GDELT PH | first seen 00:43 | heat 27
   philippinetimes.com (Philippines)
-- [Mozambique confirms attacks on "religious communities" after reported beheadings of 34 Christians - CBS News](https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3BwdXotZy1WUWh0TFpNaWVlWmN0TU1iT1Vxc3QxWGFTMFdwSVBBWVJRUzRLQW42RXBiWDNmQ0UtS3lMaU05LTRiVnRKYTFsbVl6enFuNmtzY3k1RDJzOEJxNjdvNVRTLXdkNG45ZU5nSXNaOVNmMGF2VmNRNUo4UzBXbmtreG1rV0FDdFRQd1dIZw?oc=5) | Google News US | first seen 00:43 | heat 27 | position 12
-- [SectorC: A C Compiler that fits in the 512 byte boot sector](https://github.com/xorvoid/sectorc) | Hacker News | first seen 00:43 | heat 23 | points 38, comments 4
+- [Mozambique confirms attacks on "religious communities" after reported beheadings of 34 Christians - CBS News](https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3BwdXotZy1WUWh0TFpNaWVlWmN0TU1iT1Vxc3QxWGFTMFdwSVBBWVJRUzRLQW42RXBiWDNmQ0UtS3lMaU05LTRiVnRKYTFsbVl6enFuNmtzY3k1RDJzOEJxNjdvNVRTLXdkNG45ZU5nSXNaOVNmMGF2VmNRNUo4UzBXbmtreG1rV0FDdFRQd1dIZw?oc=5) | Google News US | first seen 00:43 | heat 27 | position 14
+- [UAE orders trial of flydubai co-pilot for attempted murder and hijacking - Al Jazeera](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTA5bFotUFoxVXBWeWxyUjd2ajRONVQxRmI2Vnp6bkwzQzB1MHNkVzVDd3ZmN1RhMmhIaFB0V1piUzc3X1M4Y3hTTnFMRzlnM3VLT3hEdzhJVElqdS1ORFpkWXRpeFNjS2dYMExCWmU2M3F2ZzhkTjY4WHd5bTdTZ2lfYzVhd0JudHgtenh6ZlUtckI4dFZYSElPa1ZOMmRmWFl5LUF4YnJtczNyN29YRWFiMFTSAboBQVVfeXFMUDE2clEzUFZ5MGpJQnNDQkUzclJaOXFoX1d2RmxIdXo1UmR3VTZPazZSSWh5a1hsNzJzYVRVMmZGek5HcTZUZ0RNbEduZG81ZEVyUUJ6dmpIZzdFYUlKd2xaa0E0YlM1bEd6WkkzUjVXd0sxZVBzSW90T1M0VHVNLTktck5CMGZvYVdoUXdKbmRucmFxa2hVcFVyREZMT1V1TFJuV1NlRW4tS21GVUQwS0twV1VkaEdkQWRB?oc=5) | Google News US | first seen 03:08 | heat 27 | position 12
+- [SectorC: A C Compiler that fits in the 512 byte boot sector](https://github.com/xorvoid/sectorc) | Hacker News | first seen 00:43 | heat 23 | points 76, comments 7
   Discussion: https://news.ycombinator.com/item?id=51104448
+- [Show HN: Much Faster Rust Compiles](https://github.com/eisbaw/rustc-brr) | Hacker News | first seen 03:08 | heat 23 | points 11, comments 5
+  Discussion: https://news.ycombinator.com/item?id=51121230
 - [Watch : Good Samaritans use work ladder to rescue 2 from sinking car on icy Minnesota lake](https://www.fox29.com/news/watch-good-samaritans-use-work-ladder-rescue-2-from-sinking-car-icy-minnesota-lake) | GDELT US | first seen 00:43 | heat 23
   fox29.com (United States)
 - [AI agents could be tasked with running disinformation drives, experts warn - The Guardian](https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVc4blhhcVFzM2FGLVVCLW15TFMxVmtPT1VyWXNIS2FINHZfSzV4aktVREJuYi1vN29OZUJiN1RlNk1QLXhIWmtjTFROZ040SkVOWHRERl93RzJGZFdhM3hfdzVWSGFuX2MwYlZHeHpvT2d2bzh2aXRuamh2b3pjd2x4NS1JRzh3cXNzLXpUMk9UajBDR0RLRm52d0hKR1MyQl8zbEMyMUVrMUdBNFE?oc=5) | Google News PH | first seen 00:43 | heat 20 | position 13
 - [Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp](https://github.com/jjba23/anansi) | Hacker News | first seen 00:43 | heat 20 | points 59, comments 9
   Discussion: https://news.ycombinator.com/item?id=51096515
 - [Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins - AP News](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5) | Google News US | first seen 00:43 | heat 20 | position 13
+- [Ukraine hit by huge missile and drone attack as Trump says Putin wants peace - The Guardian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5) | Google News US | first seen 03:08 | heat 20 | position 13
 - [Watch : Good Samaritans use work ladder to rescue 2 from sinking car on icy Minnesota lake](https://www.fox2detroit.com/news/watch-good-samaritans-use-work-ladder-rescue-2-from-sinking-car-icy-minnesota-lake) | GDELT US | first seen 00:43 | heat 20
   fox2detroit.com (United States)
 - [The Robot Daily Launches AI - Powered Global News Platform Covering Humanoid Robotics and Embodied AI](http://www.philippinetimes.com/news/279533456/the-robot-daily-launches-ai-powered-global-news-platform-covering-humanoid-robotics-and-embodied-ai) | GDELT PH | first seen 00:43 | heat 18
   philippinetimes.com (Philippines)
+- [A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html) | Hacker News | first seen 00:43 | heat 17 | points 129, comments 84
+  Discussion: https://news.ycombinator.com/item?id=51077779
 - [Ttf.wtf – Lying with Ligatures](https://ttf.wtf/) | Hacker News | first seen 00:43 | heat 17 | points 99, comments 45
   Discussion: https://news.ycombinator.com/item?id=51073518
 - [Watch : Good Samaritans use work ladder to rescue 2 from sinking car on icy Minnesota lake](https://www.fox5ny.com/news/watch-good-samaritans-use-work-ladder-rescue-2-from-sinking-car-icy-minnesota-lake) | GDELT US | first seen 00:43 | heat 17
   fox5ny.com (United States)
-- [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html) | Hacker News | first seen 00:43 | heat 13 | points 91, comments 22
+- [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html) | Hacker News | first seen 00:43 | heat 13 | points 125, comments 38
   Discussion: https://news.ycombinator.com/item?id=51076195
+- [Asia’s year in review: Who had it best — and who had it worst — in 2026 - CNBC](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaWlFakhzVXI1d09OdGxscnl3OHgxVGVaY183R19KNDVNLThMOTdQcDVGZy0tQWZDQW1UZnlneUhYYWt4MnRQYWRjWm92cUZCaHJOeXc5cTdpRVVfY0VjTnFoZU1RWjFaY1MyMU9scVZGSHBZZVFSSEVoZVNneFRYSGw1Rmx0R3dpbUxBOU1KSUZhdUFZbWI0cWoxOXNuLURaeDZ3ONIBqgFBVV95cUxPaVFqLXhJclZjWUFaMGg2WWw2TF9sRVQ1eWROWFpZaVlFVk03VW1FTWV6VkJDZTQzR2plZHgySUg2R2xSVGx2OGg0eV9uczFWUmhVV1dCU294TmRaSlpsZS04RXg5V0R3a2QxaFFtVUJvRXJFdmJMbGtpT2JTZ3hHM3kxNjlmQzJBV3JZZk1ta1pFQnJra3hIb3VaVWpfUU5nOTFOa3NHOVlYZw?oc=5) | Google News PH | first seen 03:08 | heat 13 | position 14
 - [Carmen Winant : Double Jeopardy | Radcliffe Institute for Advanced Study at Harvard University](https://www.radcliffe.harvard.edu/event/2026-carmen-winant-double-jeopardy-exhibition) | GDELT US | first seen 00:43 | heat 13
   radcliffe.harvard.edu (United States)
 - [Recruiters offer up to P1 million for foreign military service, DMW warns - Daily Tribune](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQODVSdGZhbVRwRjZvWnBPbWV1YjdoUUoxTVFLS3RZWVVyT0pleDdzcmV3bEQ4cHM3Rmk4ZW9Idld0RkExdjRDSzJxRTVQYUhLY3ZmejhCOFlCY2V3MWtUNkFFVkJTYnV0M0dmbkw1TEV6bV9sa3lET21zU1JPU0tiUUFVVEhMRXc1dHJQX3UtV3RKV25KVXhNS01hVnBYek1GdEo3WGxHT0NRUQ?oc=5) | Google News PH | first seen 00:43 | heat 13 | position 14
 - [Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire - The Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5) | Google News US | first seen 00:43 | heat 13 | position 14
-- [A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html) | Hacker News | first seen 00:43 | heat 10 | points 84, comments 52
-  Discussion: https://news.ycombinator.com/item?id=51077779
+- ['I'd rather go to prison than let anyone buy my art' Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master) | Hacker News | first seen 00:43 | heat 10 | points 58, comments 12
+  Discussion: https://news.ycombinator.com/item?id=51091612
 - [Marvel Building Doomsday Footage Reveals an Unused Doctor Doom Moment With Thor](https://www.enstarz.com/articles/247317/20261229/avengers-doomsday-doctor-doom-stormbreaker-featurette.htm) | GDELT US | first seen 00:43 | heat 10
   enstarz.com (United States)
 - [ROG UNVEILS BRIGHTER OLED GAMING MONITORS FOR CES 2027](https://gadgetsmagazine.com.ph/technology/gaming/asus-rog-oled-gaming-monitors) | GDELT PH | first seen 00:43 | heat 9
   gadgetsmagazine.com.ph (Philippines)
-- ['I'd rather go to prison than let anyone buy my art' Theodore Major](https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master) | Hacker News | first seen 00:43 | heat 7 | points 21, comments 5
-  Discussion: https://news.ycombinator.com/item?id=51091612
 - [Dole intervenes in AirAsia labor dispute - Inquirer.net](https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2hkWktjTVpMS19qSktFZHNuNVlaejZ1WHNGcnROenBkNDNFRWtyeXc5b0ptS05jU19tQ19LM0l0bUVUYXVkbk51akIwRDhXd3pKZ3NITmZrLUNqV20yb2huOUcwTmNxUDJDTE9Td2Z0Ny1NRThkNGtzcC1MRTB0a21OaUrSAYoBQVVfeXFMTjZkM2xjTzJCWklrcGlMYVlfVU5aSU1HRzdKcklkNDEybGg3ZUlCV3FDVUYwWXBLa1pQT3NLazJzUjJERC1oZDlFd0diYVMxUm0yZ25OSE1FTUVYaG04LU5FYlJQeFZoMzFmNEhSNnVCaUYxNHZTMkIwdmE0ZEUxSXF6MEVDOUs4SVhR?oc=5) | Google News PH | first seen 00:43 | heat 7 | position 15
 - [Louisiana seeks to triple fees for some public records | News](https://www.nola.com/news/louisiana-wants-to-raise-public-records-fees-here-s-why-some-are-raising-concerns/article_0c81f020-44d7-4334-b116-c09ee8f046b4.html) | GDELT US | first seen 00:43 | heat 7
   nola.com (United States)
 - [Meta AI Chief Alexandr Wang Reportedly Called Humans ‘Retards’—Said AI Will Replace Us - Forbes](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWJ1eXByOGx0UXkzMFl0WG9ISmpyc3pIQWJvaWliVWpmMF9fNWRHcmhpWVpLT1Z4WDIzU212am13RU8xdXZ1ekprRXVlWTdvSVVaX0J3ckdGeDJoZkQtRzZBZkhuMEJxUlFtRUdvQmRwZmdleFpqSXFoOG9KY0pOM1dWT1FrZG1zTDRWNFcwZXVOUmlLdW5aLW9FRGZDLW9leU5ETWtoTHgzb0lpY3psQTV5NHpZT1pfYzdnTkJxYWVWSk1kWXVjYlM2V2ZHZ2o3QWc?oc=5) | Google News US | first seen 00:43 | heat 7 | position 15
+- [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/) | Hacker News | first seen 03:08 | heat 7 | points 20, comments 0
+  Discussion: https://news.ycombinator.com/item?id=51076460
 - [Finding the Cattle Queen](https://www.nplusonemag.com/online-only/online-only/finding-the-cattle-queen/) | Hacker News | first seen 00:43 | heat 3 | points 4, comments 0
   Discussion: https://news.ycombinator.com/item?id=51090634
 - [Is The Jumanji : Open World Final Shot AI ?](https://www.darkhorizons.com/is-the-jumanji-open-world-final-shot-ai/) | GDELT US | first seen 00:43 | heat 3
   darkhorizons.com (United States)
+- [Marjorie Rice’s Secret Pentagons (2017)](https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/) | Hacker News | first seen 03:08 | heat 3 | points 8, comments 0
+  Discussion: https://news.ycombinator.com/item?id=51097614
 
-## Videos (69)
+## Videos (73)
 
-- [BREAKING NEWS - WARRIORS TRADE FOR ANTHONY DAVIS](https://www.dailymotion.com/video/xc9j5s6) | Dailymotion | first seen 00:43 | heat 100 | views 4400
-- [Reacting To IN THIS WORLD Stories..](https://www.youtube.com/watch?v=l6N6eoXAn9s) | YouTube PH | first seen 00:43 | heat 100 | views 1.64808e+06, likes 46849
+- [BREAKING NEWS - WARRIORS TRADE FOR ANTHONY DAVIS](https://www.dailymotion.com/video/xc9j5s6) | Dailymotion | first seen 00:43 | heat 100 | views 4438
+- [Reacting To IN THIS WORLD Stories..](https://www.youtube.com/watch?v=l6N6eoXAn9s) | YouTube PH | first seen 00:43 | heat 100 | views 1.69313e+06, likes 48087
   Foltyn
-- [THE LAST ELEVATOR – JAPANESE HORROR GAME 👻](https://www.youtube.com/watch?v=ImIO2cTlosY) | YouTube US | first seen 00:43 | heat 100 | views 1.8717e+07, likes 13794
+- [Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross](https://www.dailymotion.com/video/xc9qmlq) | Dailymotion | first seen 03:08 | heat 100 | views 1058
+- [THE LAST ELEVATOR – JAPANESE HORROR GAME 👻](https://www.youtube.com/watch?v=ImIO2cTlosY) | YouTube US | first seen 00:43 | heat 100 | views 1.85751e+07, likes 13792
   THAM Gamer
-- [BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN](https://www.youtube.com/watch?v=RaxaMp9rBS0) | YouTube US | first seen 00:43 | heat 96 | views 7.54989e+06, likes 82893
+- [BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN](https://www.youtube.com/watch?v=RaxaMp9rBS0) | YouTube US | first seen 00:43 | heat 96 | views 9.0272e+06, likes 84624
   Zee Music South
-- [Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music](https://www.youtube.com/watch?v=NJI21Rwx64Y) | YouTube PH | first seen 00:43 | heat 96 | views 5.73004e+06, likes 11602
+- [Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music](https://www.youtube.com/watch?v=NJI21Rwx64Y) | YouTube PH | first seen 00:43 | heat 96 | views 5.73544e+06, likes 11614
   Christmas Songs and Carols - Love to Sing
-- [Steelers' Quarterback Chaos Puts Mike McCarthy on Hot Seat](https://www.dailymotion.com/video/xc97uz6) | Dailymotion | first seen 00:43 | heat 95 | views 6591
-- [Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2](https://www.youtube.com/watch?v=r39o2_VWbNY) | YouTube US | first seen 00:43 | heat 92 | views 4.52381e+06, likes 155284
+- [Steelers' Quarterback Chaos Puts Mike McCarthy on Hot Seat](https://www.dailymotion.com/video/xc97uz6) | Dailymotion | first seen 00:43 | heat 95 | views 7899
+- [Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2](https://www.youtube.com/watch?v=r39o2_VWbNY) | YouTube US | first seen 00:43 | heat 92 | views 4.85904e+06, likes 158137
   Anuel AA
-- [The Masks took me in CHINA! (The Movie)](https://www.youtube.com/watch?v=Fs-sQUAFI5g) | YouTube PH | first seen 00:43 | heat 92 | views 4.80926e+06, likes 42376
+- [The Masks took me in CHINA! (The Movie)](https://www.youtube.com/watch?v=Fs-sQUAFI5g) | YouTube PH | first seen 00:43 | heat 92 | views 4.84036e+06, likes 42492
   Xenost 
-- [NFL Week 17 Picks: Titans Upset Steelers, Seahawks Top Panthers](https://www.dailymotion.com/video/xc9jt9y) | Dailymotion | first seen 00:43 | heat 90 | views 2738
-- [WE KILLED STRAWBERRY ELEPHANT?! (Enter Brainrot)](https://www.youtube.com/watch?v=QfKZ89sQbOE) | YouTube PH | first seen 00:43 | heat 88 | views 1.24572e+06, likes 32167
+- [NFL Week 17 Picks: Titans Upset Steelers, Seahawks Top Panthers](https://www.dailymotion.com/video/xc9jt9y) | Dailymotion | first seen 00:43 | heat 90 | views 3436
+- [WE KILLED STRAWBERRY ELEPHANT?! (Enter Brainrot)](https://www.youtube.com/watch?v=QfKZ89sQbOE) | YouTube PH | first seen 00:43 | heat 88 | views 1.26953e+06, likes 32806
   Tyler & Snowi
-- [🔴LIVE | NEW Tarkov Season | Questing For NEW Boss | John | I've Got Flu | Half Stream | #BUNGULATE](https://www.youtube.com/watch?v=58N3KkWBhjQ) | YouTube US | first seen 00:43 | heat 88 | views 958213, likes 10219
+- [🔴LIVE | NEW Tarkov Season | Questing For NEW Boss | John | I've Got Flu | Half Stream | #BUNGULATE](https://www.youtube.com/watch?v=58N3KkWBhjQ) | YouTube US | first seen 00:43 | heat 88 | views 974145, likes 10324
   TheBurntPeanut
-- [How to Bounce Back After a Crushing Chiefs Loss](https://www.dailymotion.com/video/xc9idoy) | Dailymotion | first seen 00:43 | heat 85 | views 3096
-- [Bruno Mars - Just The Way You Are (Lyrics)](https://www.youtube.com/watch?v=xUszlZ4y-r0) | YouTube PH | first seen 00:43 | heat 84 | views 987188, likes 1192
+- [Game So Horrible I Had to Yap About It](https://www.youtube.com/watch?v=4Lkpgza2qpM) | YouTube US | first seen 00:43 | heat 87 | views 1.83247e+06, likes 33443
+  penguinz0
+- [How to Bounce Back After a Crushing Chiefs Loss](https://www.dailymotion.com/video/xc9idoy) | Dailymotion | first seen 00:43 | heat 85 | views 3360
+- [Bruno Mars - Just The Way You Are (Lyrics)](https://www.youtube.com/watch?v=xUszlZ4y-r0) | YouTube PH | first seen 00:43 | heat 84 | views 997965, likes 1200
   Airwave Trends
-- [I GOT MY 700 ELO BACK](https://www.youtube.com/watch?v=vru1jO4CM70) | YouTube US | first seen 00:43 | heat 83 | views 1.20278e+06, likes 11599
+- [Scammers | Official Trailer | Netflix](https://www.youtube.com/watch?v=_278WdipeUo) | YouTube PH | first seen 03:08 | heat 84 | views 242133, likes 1884
+  Netflix Philippines
+- [I GOT MY 700 ELO BACK](https://www.youtube.com/watch?v=vru1jO4CM70) | YouTube US | first seen 00:43 | heat 83 | views 1.21767e+06, likes 11719
   Jynxzi
 - [Kevin Byard III makes no excuses for loss to the Jets](https://www.dailymotion.com/video/xc98jdi) | Dailymotion | first seen 00:43 | heat 80 | views 5561
-- [RAPROJECT SIX - ALABANG (Official Music Video)](https://www.youtube.com/watch?v=Eix41ZXgx1k) | YouTube PH | first seen 00:43 | heat 80 | views 987030, likes 18180
+- [RAPROJECT SIX - ALABANG (Official Music Video)](https://www.youtube.com/watch?v=Eix41ZXgx1k) | YouTube PH | first seen 00:43 | heat 80 | views 1.01073e+06, likes 18239
   RAPROJECT SIX
-- [Game So Horrible I Had to Yap About It](https://www.youtube.com/watch?v=4Lkpgza2qpM) | YouTube US | first seen 00:43 | heat 79 | views 1.7282e+06, likes 32184
-  penguinz0
-- [Surviving the Nights on the Road to Area 51 in Roblox](https://www.youtube.com/watch?v=plo-BvhLhR4) | YouTube PH | first seen 00:43 | heat 76 | views 300700, likes 1172
+- [Surviving the Nights on the Road to Area 51 in Roblox](https://www.youtube.com/watch?v=plo-BvhLhR4) | YouTube PH | first seen 00:43 | heat 76 | views 306722, likes 1179
   PlayofEL
-- [SZA - Low (Official Video) ft. Travis Scott ](https://www.youtube.com/watch?v=4kdaKZnRtLQ) | YouTube US | first seen 00:43 | heat 75 | views 1.43314e+06, likes 87447
+- [SZA - Low (Official Video) ft. Travis Scott ](https://www.youtube.com/watch?v=4kdaKZnRtLQ) | YouTube US | first seen 00:43 | heat 75 | views 1.63482e+06, likes 93944
   SZA
-- [The Bono wave appears in the Kampar River, Indonesia](https://www.dailymotion.com/video/xc9kvu6) | Dailymotion | first seen 00:43 | heat 75 | views 2073
-- [Esoni Found a Giant Rubik's Cube in Minecraft (Tagalog)](https://www.youtube.com/watch?v=RnVjJT3A6LM) | YouTube PH | first seen 00:43 | heat 72 | views 1.35318e+06, likes 16056
+- [The Bono wave appears in the Kampar River, Indonesia](https://www.dailymotion.com/video/xc9kvu6) | Dailymotion | first seen 00:43 | heat 75 | views 2273
+- [Esoni Found a Giant Rubik's Cube in Minecraft (Tagalog)](https://www.youtube.com/watch?v=RnVjJT3A6LM) | YouTube PH | first seen 00:43 | heat 72 | views 1.35532e+06, likes 16064
   Esoni TV
-- [I Got A Job At A Pawn Shop…](https://www.youtube.com/watch?v=Dtv7eBPUbIY) | YouTube US | first seen 00:43 | heat 71 | views 812027, likes 15707
+- [I Got A Job At A Pawn Shop…](https://www.youtube.com/watch?v=Dtv7eBPUbIY) | YouTube US | first seen 00:43 | heat 71 | views 894070, likes 17122
   CaseOh
-- [A massive “whale’s mouth” cloud formation associated with a cumulonimbus arcus covers the sky over Torres (RS), Brazil](https://www.dailymotion.com/video/xc97m3i) | Dailymotion | first seen 00:43 | heat 70 | views 5148
-- [Alice](https://www.youtube.com/watch?v=HwRSE_NGqH8) | YouTube PH | first seen 00:43 | heat 68 | views 1.57545e+06, likes 10683
+- [A massive “whale’s mouth” cloud formation associated with a cumulonimbus arcus covers the sky over Torres (RS), Brazil](https://www.dailymotion.com/video/xc97m3i) | Dailymotion | first seen 00:43 | heat 70 | views 5327
+- [Rockstar Updated GTA 6 Without Telling Us...](https://www.youtube.com/watch?v=mhLwMC4Jd-k) | YouTube US | first seen 03:08 | heat 70 | views 753963, likes 14312
+  TGG
+- [Alice](https://www.youtube.com/watch?v=HwRSE_NGqH8) | YouTube PH | first seen 00:43 | heat 68 | views 1.59558e+06, likes 10763
   GDEE - Topic
-- [I Opened a Prison in Gilla](https://www.youtube.com/watch?v=52FPwLuIAXo) | YouTube US | first seen 00:43 | heat 67 | views 1.02516e+06, likes 11982
+- [I Opened a Prison in Gilla](https://www.youtube.com/watch?v=52FPwLuIAXo) | YouTube US | first seen 00:43 | heat 67 | views 1.08414e+06, likes 12415
   Slat
-- [Kilauea spews a massive 200-meter-high lava fountain to close out 2026. The eruption —which was very brief—ejected 6.2 million cubic meters of material](https://www.dailymotion.com/video/xc9gmhy) | Dailymotion | first seen 00:43 | heat 65 | views 2758
-- [We Played RUBIK`S CUBE In Minecraft!](https://www.youtube.com/watch?v=kd1qjehN_0c) | YouTube PH | first seen 00:43 | heat 64 | views 221493, likes 1998
+- [Kilauea spews a massive 200-meter-high lava fountain to close out 2026. The eruption —which was very brief—ejected 6.2 million cubic meters of material](https://www.dailymotion.com/video/xc9gmhy) | Dailymotion | first seen 00:43 | heat 65 | views 3558
+- [We Played RUBIK`S CUBE In Minecraft!](https://www.youtube.com/watch?v=kd1qjehN_0c) | YouTube PH | first seen 00:43 | heat 64 | views 225111, likes 2006
   JEEEK TV
-- [Emma Becomes a MOM in GTA 5…](https://www.youtube.com/watch?v=J4y57v2vBAE) | YouTube US | first seen 00:43 | heat 62 | views 967725, likes 10427
+- [Emma Becomes a MOM in GTA 5…](https://www.youtube.com/watch?v=J4y57v2vBAE) | YouTube US | first seen 00:43 | heat 62 | views 1.01384e+06, likes 10719
   TechyCrew
-- [BULA OFFICIAL TRAILER I Exclusively Only On Vivamax HD I Drama Philippines](https://www.youtube.com/watch?v=5UtOYp5wYnA) | YouTube PH | first seen 00:43 | heat 60 | views 147484, likes 220
+- [BULA OFFICIAL TRAILER I Exclusively Only On Vivamax HD I Drama Philippines](https://www.youtube.com/watch?v=5UtOYp5wYnA) | YouTube PH | first seen 00:43 | heat 60 | views 163351, likes 231
   AKTOR MOVIE
 - [Why This Coach Keeps Playing Scared Against Kansas City](https://www.dailymotion.com/video/xc95p92) | Dailymotion | first seen 00:43 | heat 60 | views 4776
 - [ROBLOX RIDE OUT To RIZZ GIRLS!](https://www.youtube.com/watch?v=xdLDlci6iCg) | YouTube US | first seen 00:43 | heat 58 | views 653163, likes 6986
   Techy Plays
-- [Shean - ako ang bagyo (Lyrics)](https://www.youtube.com/watch?v=iDnPggMD2Fc) | YouTube PH | first seen 00:43 | heat 56 | views 368895, likes 945
+- [Shean - ako ang bagyo (Lyrics)](https://www.youtube.com/watch?v=iDnPggMD2Fc) | YouTube PH | first seen 00:43 | heat 56 | views 374965, likes 951
   Creative Chaos
-- [Why the Warriors Had to Trade Draymond Green](https://www.dailymotion.com/video/xc9khqq) | Dailymotion | first seen 00:43 | heat 55 | views 1385
+- [Why the Warriors Had to Trade Draymond Green](https://www.dailymotion.com/video/xc9khqq) | Dailymotion | first seen 00:43 | heat 55 | views 1718
 - [$1 vs $1,000,000 Plane in Minecraft!](https://www.youtube.com/watch?v=ubmB38CWA1Y) | YouTube US | first seen 00:43 | heat 54 | views 647754, likes 7148
   TechyCraft
-- [May Multo sa Elevator ng Roblox😭](https://www.youtube.com/watch?v=Nne3ZLMfWRI) | YouTube PH | first seen 00:43 | heat 52 | views 129957, likes 0
+- [May Multo sa Elevator ng Roblox😭](https://www.youtube.com/watch?v=Nne3ZLMfWRI) | YouTube PH | first seen 00:43 | heat 52 | views 131573, likes 0
   Kuya Jepoy
-- [New Ahsoka S2 TV Promo Leaked](https://www.youtube.com/watch?v=JcnfeiQsoRo) | YouTube US | first seen 00:43 | heat 50 | views 276849, likes 2509
+- [New Ahsoka S2 TV Promo Leaked](https://www.youtube.com/watch?v=JcnfeiQsoRo) | YouTube US | first seen 00:43 | heat 52 | views 310067, likes 2682
   Rebel Force Radio
-- [Week 17 Fantasy Football RB Rankings: Top 10 Picks](https://www.dailymotion.com/video/xc9ka9a) | Dailymotion | first seen 00:43 | heat 50 | views 1256
-- [Creepy MrBeast Caught on Camera in Minecraft!](https://www.youtube.com/watch?v=eSE0EQ3s5qs) | YouTube PH | first seen 00:43 | heat 48 | views 227052, likes 1099
-  Diiian Plays
-- [Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown](https://www.youtube.com/watch?v=o3p5dkuFtxI) | YouTube US | first seen 00:43 | heat 46 | views 634864, likes 6943
+- [Week 17 Fantasy Football RB Rankings: Top 10 Picks](https://www.dailymotion.com/video/xc9ka9a) | Dailymotion | first seen 00:43 | heat 50 | views 1484
+- [Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown](https://www.youtube.com/watch?v=o3p5dkuFtxI) | YouTube US | first seen 00:43 | heat 48 | views 644851, likes 7025
   Emergency Awesome
-- [Week 17 Predictions: Vikings Beat Jets, Bengals Cover vs. Ravens](https://www.dailymotion.com/video/xc9jqj2) | Dailymotion | first seen 00:43 | heat 45 | views 1164
-- [Naging KEY O ALGO Ako Para I-TROLL ang TOXIC PLAYER sa Steal an Egg!](https://www.youtube.com/watch?v=0pFWHaIE8nk) | YouTube PH | first seen 00:43 | heat 44 | views 368056, likes 4955
+- [Creepy MrBeast Caught on Camera in Minecraft!](https://www.youtube.com/watch?v=eSE0EQ3s5qs) | YouTube PH | first seen 00:43 | heat 48 | views 228079, likes 1100
+  Diiian Plays
+- [Week 17 Predictions: Vikings Beat Jets, Bengals Cover vs. Ravens](https://www.dailymotion.com/video/xc9jqj2) | Dailymotion | first seen 00:43 | heat 45 | views 1367
+- [Naging KEY O ALGO Ako Para I-TROLL ang TOXIC PLAYER sa Steal an Egg!](https://www.youtube.com/watch?v=0pFWHaIE8nk) | YouTube PH | first seen 00:43 | heat 44 | views 369208, likes 4959
   Edo
-- [Cuba](https://www.youtube.com/watch?v=nN3lRDpzeYo) | YouTube US | first seen 00:43 | heat 42 | views 600238, likes 40121
+- [Cuba](https://www.youtube.com/watch?v=nN3lRDpzeYo) | YouTube US | first seen 00:43 | heat 43 | views 611200, likes 40643
   Jesse Welles
-- [Naging WORMS kami sa ROBLOX!! 😂](https://www.youtube.com/watch?v=HnJhXH7hgeU) | YouTube PH | first seen 00:43 | heat 40 | views 427629, likes 2968
+- [Naging WORMS kami sa ROBLOX!! 😂](https://www.youtube.com/watch?v=HnJhXH7hgeU) | YouTube PH | first seen 00:43 | heat 40 | views 429292, likes 2968
   EsoniBlox
 - [Why 49ers Fans Should Pump the Brakes](https://www.dailymotion.com/video/xc98xqa) | Dailymotion | first seen 00:43 | heat 40 | views 2293
-- [Jhené Aiko - He Belongs (Official Video)](https://www.youtube.com/watch?v=I-JM2q42CDU) | YouTube US | first seen 00:43 | heat 38 | views 264889, likes 17646
+- [Jhené Aiko - He Belongs (Official Video)](https://www.youtube.com/watch?v=I-JM2q42CDU) | YouTube US | first seen 00:43 | heat 39 | views 292387, likes 19013
   Jhené Aiko
-- [Sana'Y Di Nalang – Bandang Lapis | R&B Cover by Chico Studio](https://www.youtube.com/watch?v=k2uCPoC2yzQ) | YouTube PH | first seen 00:43 | heat 36 | views 854136, likes 546
+- [Sana'Y Di Nalang – Bandang Lapis | R&B Cover by Chico Studio](https://www.youtube.com/watch?v=k2uCPoC2yzQ) | YouTube PH | first seen 00:43 | heat 36 | views 864454, likes 551
   Chico Studio
-- [Heavy snowfall blankets northern India in white](https://www.dailymotion.com/video/xc98sjq) | Dailymotion | first seen 00:43 | heat 35 | views 1835
-- [Flight MOVES ONTO CHAPTER 4 In GTA 6!](https://www.youtube.com/watch?v=xM_bt6l8MzE) | YouTube US | first seen 00:43 | heat 33 | views 103237, likes 1267
+- [Heavy snowfall blankets northern India in white](https://www.dailymotion.com/video/xc98sjq) | Dailymotion | first seen 00:43 | heat 35 | views 2190
+- [Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)](https://www.youtube.com/watch?v=YAlewspZ9q4) | YouTube US | first seen 03:08 | heat 35 | views 299154, likes 336
+  432Hz VIBEz
+- [Flight MOVES ONTO CHAPTER 4 In GTA 6!](https://www.youtube.com/watch?v=xM_bt6l8MzE) | YouTube US | first seen 00:43 | heat 33 | views 113687, likes 1384
   NotYourAverageFlight
-- [Rafael Valerio - RV )( My Heart Still Won’t Let You Go )( Official Lyric](https://www.youtube.com/watch?v=rsNAEAeslJc) | YouTube PH | first seen 00:43 | heat 32 | views 570257, likes 2517
+- [Rafael Valerio - RV )( My Heart Still Won’t Let You Go )( Official Lyric](https://www.youtube.com/watch?v=rsNAEAeslJc) | YouTube PH | first seen 00:43 | heat 32 | views 581088, likes 2547
   Rafael Valerio
 - [Did the Chiefs just out-physical the 49ers?! 😳🏈](https://www.dailymotion.com/video/xc97e1a) | Dailymotion | first seen 00:43 | heat 30 | views 1940
-- [HUGE NEW AHSOKA TEASER JUST LEAKED... IT LOOKS GREAT.](https://www.youtube.com/watch?v=xNm7FoSr670) | YouTube US | first seen 00:43 | heat 29 | views 85947, likes 1625
+- [HUGE NEW AHSOKA TEASER JUST LEAKED... IT LOOKS GREAT.](https://www.youtube.com/watch?v=xNm7FoSr670) | YouTube US | first seen 00:43 | heat 29 | views 98568, likes 1776
   EckhartsLadder
-- [Libu-Libong Buwan (Uuwian) - Wedding Version](https://www.youtube.com/watch?v=NwBFP6qMyc8) | YouTube PH | first seen 00:43 | heat 28 | views 280406, likes 3923
+- [Libu-Libong Buwan (Uuwian) - Wedding Version](https://www.youtube.com/watch?v=NwBFP6qMyc8) | YouTube PH | first seen 00:43 | heat 28 | views 286853, likes 3950
   Kyle Raphael
-- [Kevin Gates - Weather](https://www.youtube.com/watch?v=mv2Ea3tY0Bk) | YouTube US | first seen 00:43 | heat 25 | views 50640, likes 3574
+- [Kevin Gates - Weather](https://www.youtube.com/watch?v=mv2Ea3tY0Bk) | YouTube US | first seen 00:43 | heat 25 | views 64111, likes 4013
   kevingatesTV
-- [Wild Fight Takes Over the Family Feud Stage](https://www.dailymotion.com/video/xc9hofe) | Dailymotion | first seen 00:43 | heat 25 | views 967
-- [Esremborak - Mahal Magmahal (Lyrics)](https://www.youtube.com/watch?v=byyNCFvk92A) | YouTube PH | first seen 00:43 | heat 24 | views 157419, likes 299
+- [Wild Fight Takes Over the Family Feud Stage](https://www.dailymotion.com/video/xc9hofe) | Dailymotion | first seen 00:43 | heat 25 | views 1090
+- [Esremborak - Mahal Magmahal (Lyrics)](https://www.youtube.com/watch?v=byyNCFvk92A) | YouTube PH | first seen 00:43 | heat 24 | views 161263, likes 304
   Lyric Camp
-- [Sean Rii - Meme Tonight (Official Music Video)](https://www.youtube.com/watch?v=Z1jtavBTw7U) | YouTube US | first seen 00:43 | heat 21 | views 755454, likes 9547
+- [Sean Rii - Meme Tonight (Official Music Video)](https://www.youtube.com/watch?v=Z1jtavBTw7U) | YouTube US | first seen 00:43 | heat 21 | views 757039, likes 9554
   Sean Rii
-- [Commanders sign Jauan Jennings as WR room stays banged up | The Sports Junkies](https://www.dailymotion.com/video/xc9fuda) | Dailymotion | first seen 00:43 | heat 20 | views 1056
-- [I CAN SHAPESHIFT TO ANY FAMOUS SCARY MONSTER TO PRANK MY FRIEND'S in Minecraft](https://www.youtube.com/watch?v=Tu8IA_MtC3k) | YouTube PH | first seen 00:43 | heat 20 | views 127323, likes 646
+- [Commanders sign Jauan Jennings as WR room stays banged up | The Sports Junkies](https://www.dailymotion.com/video/xc9fuda) | Dailymotion | first seen 00:43 | heat 20 | views 1165
+- [I CAN SHAPESHIFT TO ANY FAMOUS SCARY MONSTER TO PRANK MY FRIEND'S in Minecraft](https://www.youtube.com/watch?v=Tu8IA_MtC3k) | YouTube PH | first seen 00:43 | heat 20 | views 127815, likes 646
   NAMNAM TV
 - [You Keep Callin’ Me Crazy](https://www.youtube.com/watch?v=nLPP9kH9hhQ) | YouTube US | first seen 00:43 | heat 17 | views 65305, likes 2197
   Queen Butterfly - Topic
-- [Unwell - Matchbox Twenty | Serenade Studio (Romantic Rock Cover)](https://www.youtube.com/watch?v=7SU4XgMoDDw) | YouTube PH | first seen 00:43 | heat 16 | views 387844, likes 401
+- [Unwell - Matchbox Twenty | Serenade Studio (Romantic Rock Cover)](https://www.youtube.com/watch?v=7SU4XgMoDDw) | YouTube PH | first seen 00:43 | heat 16 | views 395362, likes 404
   Serenade Studio
 - [Cowboys Drop Their 4th Straight In Yet Another Penalty-Filled Loss To The Jaguars | Shan & RJ](https://www.dailymotion.com/video/xc94u1y) | Dailymotion | first seen 00:43 | heat 15 | views 1692
-- [Liku Piku](https://www.youtube.com/watch?v=gfKfbhT-3Xg) | YouTube US | first seen 00:43 | heat 12 | views 71150, likes 1855
+- [Liku Piku](https://www.youtube.com/watch?v=gfKfbhT-3Xg) | YouTube US | first seen 00:43 | heat 13 | views 71370, likes 1859
   Jura (3 Dise) - Topic
 - [matamo](https://www.youtube.com/watch?v=U2nL0ble2Ck) | YouTube PH | first seen 00:43 | heat 12 | views 133433, likes 4103
   Arthur Nery - Topic
 - [Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Faces Backlash on Cuba Attacks](https://www.dailymotion.com/video/xc9go8q) | Dailymotion | first seen 00:43 | heat 10 | views 866
-- [CHILL REGGAE REMIX 2026 🇵🇭 RELAXING SLOWROCK REGGAE ❤️ | ALL TIME FAVARITE REGGAE SONGS](https://www.youtube.com/watch?v=pYr79J7CZVc) | YouTube PH | first seen 00:43 | heat 8 | views 128200, likes 1537
-  Cozy Christmas Vibes
-- [Shenseea - Garden (SHLD Remix)](https://www.youtube.com/watch?v=Gx8QPd_aA4s) | YouTube US | first seen 00:43 | heat 8 | views 49038, likes 1389
+- [Shenseea - Garden (SHLD Remix)](https://www.youtube.com/watch?v=Gx8QPd_aA4s) | YouTube US | first seen 00:43 | heat 9 | views 49316, likes 1391
   SHLD
+- [CHILL REGGAE REMIX 2026 🇵🇭 RELAXING SLOWROCK REGGAE ❤️ | ALL TIME FAVARITE REGGAE SONGS](https://www.youtube.com/watch?v=pYr79J7CZVc) | YouTube PH | first seen 00:43 | heat 8 | views 128893, likes 1541
+  Cozy Christmas Vibes
 - [NYC councilman calls on DOE to review student discipline after Jacky Liang killing](https://www.dailymotion.com/video/xc9hwm6) | Dailymotion | first seen 00:43 | heat 5 | views 787
-- ['Los Salvajes Bravos' Official Full Trailer | Romnick Sarmenta, Ruru Madrid (MMFF 2026)](https://www.youtube.com/watch?v=692aRN2Nrkg) | YouTube PH | first seen 00:43 | heat 4 | views 172889, likes 828
+- ['Los Salvajes Bravos' Official Full Trailer | Romnick Sarmenta, Ruru Madrid (MMFF 2026)](https://www.youtube.com/watch?v=692aRN2Nrkg) | YouTube PH | first seen 00:43 | heat 4 | views 174662, likes 830
   JesComTV
-- [Love & Hate](https://www.youtube.com/watch?v=PSlOswn-Owk) | YouTube US | first seen 00:43 | heat 4 | views 59181, likes 1211
+- [Love & Hate](https://www.youtube.com/watch?v=PSlOswn-Owk) | YouTube US | first seen 00:43 | heat 4 | views 59326, likes 1212
   Saii Kay - Topic
 
-## Trending topics (65)
+## Trending topics (81)
 
 - [Eve Brenner](https://en.wikipedia.org/wiki/Eve_Brenner) | Wikipedia | first seen 00:43 | heat 100 | views 94081, prev_day 9099
 - [Shadowolattract/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms](https://github.com/Shadowolattract/Lossless-Scaling-Desktop) | GitHub | first seen 00:43 | heat 100 | stars 1155, forks 0
+- [Spynovastaple/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) | GitHub | first seen 03:08 | heat 100 | stars 1153, forks 0
 - [louisville vs auburn](https://trends.google.com/trends/explore?q=louisville%20vs%20auburn&geo=US) | Google Trends US | first seen 00:43 | heat 100 | searches 50000
-- [new year's eve](https://trends.google.com/trends/explore?q=new%20year%27s%20eve&geo=PH) | Google Trends PH | first seen 00:43 | heat 100 | searches 5000
+- [man utd vs sunderland](https://trends.google.com/trends/explore?q=man%20utd%20vs%20sunderland&geo=US) | Google Trends US | first seen 03:08 | heat 100 | searches 5000
+- [new year's eve](https://trends.google.com/trends/explore?q=new%20year%27s%20eve&geo=PH) | Google Trends PH | first seen 00:43 | heat 100 | searches 20000
 - [National Payments Corporation of India](https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India) | Wikipedia | first seen 00:43 | heat 96 | views 324263, prev_day 42432
-- [fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust](https://github.com/fursonek/smooth) | GitHub | first seen 00:43 | heat 95 | stars 12974, forks 1420
+- [DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.](https://github.com/DeadInternetStudios/wet-pixels) | GitHub | first seen 03:08 | heat 95 | stars 1154, forks 192
+- [fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust](https://github.com/fursonek/smooth) | GitHub | first seen 00:43 | heat 95 | stars 13064, forks 1429
 - [Julián Quiñones](https://en.wikipedia.org/wiki/Julián_Quiñones) | Wikipedia | first seen 00:43 | heat 92 | views 49275, prev_day 12725
-- [andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.](https://github.com/andrew-babo/gflow4ai) | GitHub | first seen 00:43 | heat 90 | stars 2120, forks 59
+- [andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.](https://github.com/andrew-babo/gflow4ai) | GitHub | first seen 00:43 | heat 90 | stars 2125, forks 59
 - [ben roethlisberger](https://trends.google.com/trends/explore?q=ben%20roethlisberger&geo=US) | Google Trends US | first seen 00:43 | heat 90 | searches 5000
+- [fulham vs arsenal](https://trends.google.com/trends/explore?q=fulham%20vs%20arsenal&geo=US) | Google Trends US | first seen 03:08 | heat 90 | searches 5000
 - [sotto quo warranto legal issues](https://trends.google.com/trends/explore?q=sotto%20quo%20warranto%20legal%20issues&geo=PH) | Google Trends PH | first seen 00:43 | heat 90 | searches 2000
 - [Alina Fernández](https://en.wikipedia.org/wiki/Alina_Fernández) | Wikipedia | first seen 00:43 | heat 88 | views 44150, prev_day 12271
-- [anomalyco/bloodshot: A code-first film studio written in Blood](https://github.com/anomalyco/bloodshot) | GitHub | first seen 00:43 | heat 85 | stars 7464, forks 441
+- [anomalyco/bloodshot: A code-first film studio written in Blood](https://github.com/anomalyco/bloodshot) | GitHub | first seen 00:43 | heat 85 | stars 7549, forks 447
 - [Zac Brown](https://en.wikipedia.org/wiki/Zac_Brown) | Wikipedia | first seen 00:43 | heat 84 | views 47333, prev_day 16994
 - [Kendra Scott](https://en.wikipedia.org/wiki/Kendra_Scott) | Wikipedia | first seen 00:43 | heat 80 | views 62110, prev_day 25581
-- [constantterm/gln](https://github.com/constantterm/gln) | GitHub | first seen 00:43 | heat 80 | stars 2194, forks 414
+- [constantterm/gln](https://github.com/constantterm/gln) | GitHub | first seen 00:43 | heat 80 | stars 2312, forks 456
 - [india vs south africa](https://trends.google.com/trends/explore?q=india%20vs%20south%20africa&geo=US) | Google Trends US | first seen 00:43 | heat 80 | searches 2000
 - [lotto result december 30 2026](https://trends.google.com/trends/explore?q=lotto%20result%20december%2030%202026&geo=PH) | Google Trends PH | first seen 00:43 | heat 80 | searches 2000
+- [newcastle vs nottm forest](https://trends.google.com/trends/explore?q=newcastle%20vs%20nottm%20forest&geo=US) | Google Trends US | first seen 03:08 | heat 80 | searches 1000
+- [quadrantids meteor shower](https://trends.google.com/trends/explore?q=quadrantids%20meteor%20shower&geo=PH) | Google Trends PH | first seen 03:08 | heat 80 | searches 200
 - [S. Niranjan Reddy](https://en.wikipedia.org/wiki/S._Niranjan_Reddy) | Wikipedia | first seen 00:43 | heat 76 | views 20930, prev_day 9043
-- [zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.](https://github.com/zhinea/tinydroid) | GitHub | first seen 00:43 | heat 75 | stars 3401, forks 387
+- [zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.](https://github.com/zhinea/tinydroid) | GitHub | first seen 00:43 | heat 75 | stars 3501, forks 395
 - [Aadhaar](https://en.wikipedia.org/wiki/Aadhaar) | Wikipedia | first seen 00:43 | heat 72 | views 27666, prev_day 15589
+- [honor x6f 7000mah battery](https://trends.google.com/trends/explore?q=honor%20x6f%207000mah%20battery&geo=PH) | Google Trends PH | first seen 03:08 | heat 70 | searches 200
 - [nebraska football](https://trends.google.com/trends/explore?q=nebraska%20football&geo=US) | Google Trends US | first seen 00:43 | heat 70 | searches 500
+- [palace vs bournemouth](https://trends.google.com/trends/explore?q=palace%20vs%20bournemouth&geo=US) | Google Trends US | first seen 03:08 | heat 70 | searches 1000
 - [singapore changi airport](https://trends.google.com/trends/explore?q=singapore%20changi%20airport&geo=PH) | Google Trends PH | first seen 00:43 | heat 70 | searches 500
-- [yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android](https://github.com/yetone/alma) | GitHub | first seen 00:43 | heat 70 | stars 8241, forks 1314
+- [yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android](https://github.com/yetone/alma) | GitHub | first seen 00:43 | heat 70 | stars 8257, forks 1317
 - [Luke Littler](https://en.wikipedia.org/wiki/Luke_Littler) | Wikipedia | first seen 00:43 | heat 68 | views 26972, prev_day 15915
-- [context-dot-dev/blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file](https://github.com/context-dot-dev/blood-browser) | GitHub | first seen 00:43 | heat 65 | stars 5363, forks 412
+- [context-dot-dev/blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file](https://github.com/context-dot-dev/blood-browser) | GitHub | first seen 00:43 | heat 65 | stars 5429, forks 422
 - [.xyz](https://en.wikipedia.org/wiki/.xyz) | Wikipedia | first seen 00:43 | heat 64 | views 55907, prev_day 33647
 - [Digger (2026 film)](https://en.wikipedia.org/wiki/Digger_(2026_film)) | Wikipedia | first seen 00:43 | heat 60 | views 32535, prev_day 20367
-- [NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root](https://github.com/NarYuki/Droidmony) | GitHub | first seen 00:43 | heat 60 | stars 2496, forks 231
+- [NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root](https://github.com/NarYuki/Droidmony) | GitHub | first seen 00:43 | heat 60 | stars 2594, forks 241
+- [coventry vs brentford](https://trends.google.com/trends/explore?q=coventry%20vs%20brentford&geo=US) | Google Trends US | first seen 03:08 | heat 60 | searches 500
 - [harry potter movies](https://trends.google.com/trends/explore?q=harry%20potter%20movies&geo=PH) | Google Trends PH | first seen 00:43 | heat 60 | searches 100
 - [six kings slam](https://trends.google.com/trends/explore?q=six%20kings%20slam&geo=US) | Google Trends US | first seen 00:43 | heat 60 | searches 200
 - [1337x](https://en.wikipedia.org/wiki/1337x) | Wikipedia | first seen 00:43 | heat 56 | views 22855, prev_day 14438
-- [everettjf/PocketNT: Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.](https://github.com/everettjf/PocketNT) | GitHub | first seen 00:43 | heat 55 | stars 3150, forks 198
+- [everettjf/PocketNT: Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.](https://github.com/everettjf/PocketNT) | GitHub | first seen 00:43 | heat 55 | stars 3226, forks 200
 - [Charles Dickens](https://en.wikipedia.org/wiki/Charles_Dickens) | Wikipedia | first seen 00:43 | heat 52 | views 25255, prev_day 15963
+- [6/55 lotto result today](https://trends.google.com/trends/explore?q=6/55%20lotto%20result%20today&geo=PH) | Google Trends PH | first seen 00:43 | heat 50 | searches 200
+- [chattanooga basketball](https://trends.google.com/trends/explore?q=chattanooga%20basketball&geo=US) | Google Trends US | first seen 03:08 | heat 50 | searches 500
 - [fireworks](https://trends.google.com/trends/explore?q=fireworks&geo=PH) | Google Trends PH | first seen 00:43 | heat 50 | searches 500
-- [rysana-os/ftlc: FTLC is a C and C++ compiler](https://github.com/rysana-os/ftlc) | GitHub | first seen 00:43 | heat 50 | stars 2122, forks 136
+- [rysana-os/ftlc: FTLC is a C and C++ compiler](https://github.com/rysana-os/ftlc) | GitHub | first seen 00:43 | heat 50 | stars 2131, forks 137
 - [vini jr](https://trends.google.com/trends/explore?q=vini%20jr&geo=US) | Google Trends US | first seen 00:43 | heat 50 | searches 200
 - [Fidel Castro Díaz-Balart](https://en.wikipedia.org/wiki/Fidel_Castro_Díaz-Balart) | Wikipedia | first seen 00:43 | heat 48 | views 20282, prev_day 12986
 - [EddizEge/nobody: A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.](https://github.com/EddizEge/nobody) | GitHub | first seen 00:43 | heat 45 | stars 1100, forks 181
 - [List of Tamil films of 2026](https://en.wikipedia.org/wiki/List_of_Tamil_films_of_2026) | Wikipedia | first seen 00:43 | heat 44 | views 34704, prev_day 23530
 - [2027 mock draft dolphins](https://trends.google.com/trends/explore?q=2027%20mock%20draft%20dolphins&geo=US) | Google Trends US | first seen 00:43 | heat 40 | searches 200
-- [6/55 lotto result today](https://trends.google.com/trends/explore?q=6/55%20lotto%20result%20today&geo=PH) | Google Trends PH | first seen 00:43 | heat 40 | searches 200
 - [Frances Fisher](https://en.wikipedia.org/wiki/Frances_Fisher) | Wikipedia | first seen 00:43 | heat 40 | views 26925, prev_day 18607
-- [canaone-ca/canada-one: Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.](https://github.com/canaone-ca/canada-one) | GitHub | first seen 00:43 | heat 40 | stars 1954, forks 6
+- [canaone-ca/canada-one: Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.](https://github.com/canaone-ca/canada-one) | GitHub | first seen 00:43 | heat 40 | stars 1955, forks 6
+- [heather thompson day](https://trends.google.com/trends/explore?q=heather%20thompson%20day&geo=US) | Google Trends US | first seen 03:08 | heat 40 | searches 200
+- [new years resolution](https://trends.google.com/trends/explore?q=new%20years%20resolution&geo=PH) | Google Trends PH | first seen 03:08 | heat 40 | searches 100
 - [Globe Soccer Awards](https://en.wikipedia.org/wiki/Globe_Soccer_Awards) | Wikipedia | first seen 00:43 | heat 36 | views 25671, prev_day 17865
-- [brocketdesign/cat-cursor: Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.](https://github.com/brocketdesign/cat-cursor) | GitHub | first seen 00:43 | heat 35 | stars 1725, forks 309
+- [brocketdesign/cat-cursor: Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.](https://github.com/brocketdesign/cat-cursor) | GitHub | first seen 00:43 | heat 35 | stars 1732, forks 313
 - [Ram Kumar (filmmaker)](https://en.wikipedia.org/wiki/Ram_Kumar_(filmmaker)) | Wikipedia | first seen 00:43 | heat 32 | views 20954, prev_day 15244
-- [andrewtdiz/anime-pilot: An anime character built from code in Clay Engine](https://github.com/andrewtdiz/anime-pilot) | GitHub | first seen 00:43 | heat 30 | stars 1234, forks 138
+- [andrewtdiz/anime-pilot: An anime character built from code in Clay Engine](https://github.com/andrewtdiz/anime-pilot) | GitHub | first seen 00:43 | heat 30 | stars 1240, forks 140
 - [cba](https://trends.google.com/trends/explore?q=cba&geo=PH) | Google Trends PH | first seen 00:43 | heat 30 | searches 200
 - [social security office](https://trends.google.com/trends/explore?q=social%20security%20office&geo=US) | Google Trends US | first seen 00:43 | heat 30 | searches 200
+- [the town](https://trends.google.com/trends/explore?q=the%20town&geo=US) | Google Trends US | first seen 03:08 | heat 30 | searches 200
 - [Cristiano Ronaldo](https://en.wikipedia.org/wiki/Cristiano_Ronaldo) | Wikipedia | first seen 00:43 | heat 28 | views 27864, prev_day 20308
-- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) | GitHub | first seen 00:43 | heat 25 | stars 1165, forks 395
+- [AliSharjeell/BUADive: Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task](https://github.com/AliSharjeell/BUADive) | GitHub | first seen 00:43 | heat 25 | stars 1262, forks 191
+- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) | GitHub | first seen 00:43 | heat 25 | stars 1172, forks 395
 - [Google](https://en.wikipedia.org/wiki/Google) | Wikipedia | first seen 00:43 | heat 24 | views 22257, prev_day 16444
-- [AliSharjeell/BUADive: Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task](https://github.com/AliSharjeell/BUADive) | GitHub | first seen 00:43 | heat 20 | stars 1240, forks 185
 - [Personal life of Clint Eastwood](https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood) | Wikipedia | first seen 00:43 | heat 20 | views 28236, prev_day 21152
 - [grocery store](https://trends.google.com/trends/explore?q=grocery%20store&geo=PH) | Google Trends PH | first seen 00:43 | heat 20 | searches 200
+- [manila film festival](https://trends.google.com/trends/explore?q=manila%20film%20festival&geo=PH) | Google Trends PH | first seen 03:08 | heat 20 | searches 200
+- [playoffs](https://trends.google.com/trends/explore?q=playoffs&geo=US) | Google Trends US | first seen 03:08 | heat 20 | searches 200
 - [vxus](https://trends.google.com/trends/explore?q=vxus&geo=US) | Google Trends US | first seen 00:43 | heat 20 | searches 200
 - [Spider-Man: Brand New Day](https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day) | Wikipedia | first seen 00:43 | heat 16 | views 52512, prev_day 39532
-- [AgentlyLabs/OpenFactory: The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.](https://github.com/AgentlyLabs/OpenFactory) | GitHub | first seen 00:43 | heat 15 | stars 1303, forks 175
+- [AgentlyLabs/OpenFactory: The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.](https://github.com/AgentlyLabs/OpenFactory) | GitHub | first seen 00:43 | heat 15 | stars 1317, forks 176
 - [Elizabeth Holmes](https://en.wikipedia.org/wiki/Elizabeth_Holmes) | Wikipedia | first seen 00:43 | heat 12 | views 67791, prev_day 51697
 - [Symbolia-Assurance/hybrid-cls-v2: Efficient KV-Cache & Fast-Weight Prefill for coding and language](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | GitHub | first seen 00:43 | heat 10 | stars 1145, forks 109
 - [djt stock](https://trends.google.com/trends/explore?q=djt%20stock&geo=US) | Google Trends US | first seen 00:43 | heat 10 | searches 200
+- [lacey evans](https://trends.google.com/trends/explore?q=lacey%20evans&geo=US) | Google Trends US | first seen 03:08 | heat 10 | searches 200
 - [new years eve](https://trends.google.com/trends/explore?q=new%20years%20eve&geo=PH) | Google Trends PH | first seen 00:43 | heat 10 | searches 200
 - [The Hunger Games: Sunrise on the Reaping](https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping) | Wikipedia | first seen 00:43 | heat 8 | views 58512, prev_day 45277
-- [adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.](https://github.com/adaptyteam/paywall-expert) | GitHub | first seen 00:43 | heat 5 | stars 1276, forks 77
+- [adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.](https://github.com/adaptyteam/paywall-expert) | GitHub | first seen 00:43 | heat 5 | stars 1279, forks 77
 - [Che Guevara](https://en.wikipedia.org/wiki/Che_Guevara) | Wikipedia | first seen 00:43 | heat 4 | views 62556, prev_day 48611
 
-## Science & space (55)
+## Science & space (56)
 
 - [Prescribed Fire Rx Newton 0510, Newton, Texas](https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510) | NASA EONET | first seen 00:43 | heat 100
   Natural event in progress: Wildfires
@@ -374,6 +437,8 @@ Time zone: Asia/Manila. Collected over 1 runs; 380 unique items. Every entry lin
   A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right…
 - [Stochastic processes and statistical mechanics](https://openalex.org/topics/T11152) | OpenAlex | first seen 00:43 | heat 100 | papers_this_week 666, papers_week_before 288
   Research topic with fast-growing publication volume
+- [TB 26-11: Woven Fabric for Use in a High Oxygen Environment](https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/) | NASA News | first seen 03:08 | heat 100
+  For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environmen…
 - [Prescribed Fire TPR Texas Point RX, Jefferson, Texas](https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061) | NASA EONET | first seen 00:43 | heat 96
   Natural event in progress: Wildfires
 - [Spectral Theory in Mathematical Physics](https://openalex.org/topics/T11022) | OpenAlex | first seen 00:43 | heat 95 | papers_this_week 475, papers_week_before 248
@@ -479,16 +544,26 @@ Time zone: Asia/Manila. Collected over 1 runs; 380 unique items. Every entry lin
 - [Wildfire Little Ridge, Highland, Virginia](https://irwin.doi.gov/observer/incidents/2026-VAVAF-260139) | NASA EONET | first seen 00:43 | heat 4
   Natural event in progress: Wildfires
 
-## Business & companies (30)
+## Business & companies (35)
 
+- [GROOVE BOTANICALS INC.: 8-K filing (Item 8.01, 9.01)](https://www.sec.gov/Archives/edgar/data/918573/000147793226007829/0001477932-26-007829-index.htm) | SEC EDGAR | first seen 03:08 | heat 100
+  Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
 - [MSD Investment Corp.: 8-K filing (Item 7.01)](https://www.sec.gov/Archives/edgar/data/1849894/000119312526514411/0001193125-26-514411-index.htm) | SEC EDGAR | first seen 00:43 | heat 100
   Item 7.01: Regulation FD Disclosure
+- [ADAMS STREET CREDIT SOLUTIONS FUND: 8-K filing (Item 3.02, 8.01)](https://www.sec.gov/Archives/edgar/data/1772918/000119312526514519/0001193125-26-514519-index.htm) | SEC EDGAR | first seen 03:08 | heat 97
+  Item 3.02: Unregistered Sales of Equity Securities Item 8.01: Other Events
 - [ENERGY FOCUS, INC/DE: 8-K filing (Item 1.01, 3.02, 9.01)](https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm) | SEC EDGAR | first seen 00:43 | heat 97
   Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 9.01: Financial Statements and Exhibits
+- [BBCMS Mortgage Trust 2026-5C44: 8-K filing (Item 1.01, 9.01)](https://www.sec.gov/Archives/edgar/data/2168148/000153949726003434/0001539497-26-003434-index.htm) | SEC EDGAR | first seen 03:08 | heat 93
+  Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
 - [BROOKFIELD REAL ESTATE INCOME TRUST INC.: 8-K filing (Item 7.01)](https://www.sec.gov/Archives/edgar/data/1713407/000171340726000124/0001713407-26-000124-index.htm) | SEC EDGAR | first seen 00:43 | heat 93
   Item 7.01: Regulation FD Disclosure
 - [Apollo Asset Backed Credit Co LLC: 8-K filing (Item 3.02, 8.01, 9.01)](https://www.sec.gov/Archives/edgar/data/2000597/000119312526514366/0001193125-26-514366-index.htm) | SEC EDGAR | first seen 00:43 | heat 90
   Item 3.02: Unregistered Sales of Equity Securities Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- [FIRST MID BANCSHARES, INC.: 8-K filing (Item 8.01)](https://www.sec.gov/Archives/edgar/data/700565/000117184326008313/0001171843-26-008313-index.htm) | SEC EDGAR | first seen 03:08 | heat 90
+  Item 8.01: Other Events
+- [ChampionsGate Acquisition Corp: 8-K filing (Item 8.01, 9.01)](https://www.sec.gov/Archives/edgar/data/2024460/000121390026133916/0001213900-26-133916-index.htm) | SEC EDGAR | first seen 03:08 | heat 87
+  Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
 - [Fidelity Core Real Estate Fund: 8-K filing (Item 7.01)](https://www.sec.gov/Archives/edgar/data/1953520/000119312526514362/0001193125-26-514362-index.htm) | SEC EDGAR | first seen 00:43 | heat 87
   Item 7.01: Regulation FD Disclosure
 - [Brightwood Capital Corp I: 8-K filing (Item 8.01)](https://www.sec.gov/Archives/edgar/data/1895316/000110465926141559/0001104659-26-141559-index.htm) | SEC EDGAR | first seen 00:43 | heat 83
